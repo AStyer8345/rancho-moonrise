@@ -2678,3 +2678,7 @@ Launch-blocker sweep and conversion sharpening across the primary pages, ahead o
 - Added the `Ashley · Rancho Moonrise` author block, switched `BlogPosting.author` to Ashley, and bumped `dateModified` and the sitemap `lastmod` to 2026-11-25.
 - Answered three of the page's own tour questions with facts already published on the weddings page (rain spaces and umbrellas, outside caterers, benches and chairs in the rental). Fixed a doubled phrase in the buyout paragraph.
 - Testimonial still blocked: no approved wedding quote on file. Not seen rendered (preview server declined in the unattended run).
+
+## 2026-11-28 — rancho-site-daily: rain-plan guide linked from two wedding posts
+- `/blog/wedding-weekend-near-austin/` and `/blog/ranch-wedding-venue-near-austin/` now link `/blog/outdoor-wedding-near-austin-rain-plan/` where each mentions the weather plan (`e7e698d`, verified live). The guide's only other inbound link besides the blog index was `/weddings/`.
+- Gate: brand canary passes; `/safari-tents-near-austin/` still not surfacing; 38/38 sitemap routes 200 with JSON-LD and breadcrumbs. Search Console not reachable; PageSpeed API 429.
