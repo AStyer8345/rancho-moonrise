@@ -2682,3 +2682,9 @@ Launch-blocker sweep and conversion sharpening across the primary pages, ahead o
 ## 2026-11-28 — rancho-site-daily: rain-plan guide linked from two wedding posts
 - `/blog/wedding-weekend-near-austin/` and `/blog/ranch-wedding-venue-near-austin/` now link `/blog/outdoor-wedding-near-austin-rain-plan/` where each mentions the weather plan (`e7e698d`, verified live). The guide's only other inbound link besides the blog index was `/weddings/`.
 - Gate: brand canary passes; `/safari-tents-near-austin/` still not surfacing; 38/38 sitemap routes 200 with JSON-LD and breadcrumbs. Search Console not reachable; PageSpeed API 429.
+
+## 2026-11-29 — rancho-site-daily: ranch-wedding-venue guide added to two Related Reading lists
+- `/blog/ranch-wedding-texas/` and `/blog/wedding-venues-near-austin/` now list `/blog/ranch-wedding-venue-near-austin/` under Related Reading (`d2eedbc`, verified live). In-content inbound links to that guide: 2 → 4.
+- Gate: brand canary passes; `/safari-tents-near-austin/` still not surfacing; 38/38 sitemap routes 200 with JSON-LD and breadcrumbs. AEO-block count corrected to 25 of 38 (11/25 and 11/28 logs said 26).
+- Checked two on-site "conflicts" a search engine answer reported (bathrooms, mini fridge): neither is in the source. No change.
+- Not done: Search Console (no API access), PageSpeed (429). Run-log: `run-logs/2026-11-29-seo.md`.
