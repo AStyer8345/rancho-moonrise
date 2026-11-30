@@ -2688,3 +2688,10 @@ Launch-blocker sweep and conversion sharpening across the primary pages, ahead o
 - Gate: brand canary passes; `/safari-tents-near-austin/` still not surfacing; 38/38 sitemap routes 200 with JSON-LD and breadcrumbs. AEO-block count corrected to 25 of 38 (11/25 and 11/28 logs said 26).
 - Checked two on-site "conflicts" a search engine answer reported (bathrooms, mini fridge): neither is in the source. No change.
 - Not done: Search Console (no API access), PageSpeed (429). Run-log: `run-logs/2026-11-29-seo.md`.
+
+## 2026-11-30 — rancho-site-daily: two admin copy edits baked into the static HTML
+- `/weddings/` booking-lead-time answer says 2027 Saturday availability in the visible FAQ and the `FAQPage` schema (was 2026); `/horses/` static H1 is "HORSES" (`4368459`, verified live). Both match what the admin already shows visitors.
+- The admin "breakfast tacos" sentence on the After Party card is still not baked (banned phrase, open question for Ashley).
+- Gate: brand canary passes; `/safari-tents-near-austin/` still not surfacing; 38/38 sitemap routes 200 with JSON-LD and breadcrumbs; AEO blocks on 25 of 38.
+- Re-checked the bathroom "conflict" a search engine answer reports: the quoted wording is nowhere in the repo or on the live pages. No change.
+- Not done: Search Console (no API access), PageSpeed (429). `sync-cms-copy.py` missed the matching schema string; fixed by hand, script not diagnosed. Run-log: `run-logs/2026-11-30-seo.md`.
