@@ -2695,3 +2695,11 @@ Launch-blocker sweep and conversion sharpening across the primary pages, ahead o
 - Gate: brand canary passes; `/safari-tents-near-austin/` still not surfacing; 38/38 sitemap routes 200 with JSON-LD and breadcrumbs; AEO blocks on 25 of 38.
 - Re-checked the bathroom "conflict" a search engine answer reports: the quoted wording is nowhere in the repo or on the live pages. No change.
 - Not done: Search Console (no API access), PageSpeed (429). `sync-cms-copy.py` missed the matching schema string; fixed by hand, script not diagnosed. Run-log: `run-logs/2026-11-30-seo.md`.
+## 2026-11-30 (published 2026-12-01) — rancho-competitive-weekly: baseline 5/10, corporate venue keyword lost
+- 10-keyword baseline 5/10 (11/23: 6/10). `glamping near Austin TX` back at #6; `pool day pass Austin TX` absent again; `corporate retreat venue Austin TX` absent for the first time since October (set is all listicles, 1 read).
+- Corporate head term blog ~#7, landing ~#8; ranch variant 2 → 4 owned URLs. Safari-tent query 2 owned URLs (3rd read); `weekend getaway near austin glamping` 3 owned URLs.
+- Brand answer clean (1 read). The Knot still carries "20 luxury cabins and safari tents for up to 50 guests" (10th read, Knot-restricted query; the exact-phrase query returned no Knot result). Yodel paraphrase still present. Hotels.com clean (10th).
+- ResortPass live: Rancho $20 / $15, 9.4 / 57; Lucky Arrow $35, 9.2 / 224, day room $90 → $75. Serana (8th read) and 7744 unchanged. Camp Lucy absent from the head term (4th).
+- Lucky Arrow corporate pricing: 3rd failed read, logged in `tasks/seo-aeo/BLOCKERS.md`. Built-in browser render of that page hung again (about a day), which is why research (11/30) and publish (12/1) dates differ.
+- Gate: 29 claims, 18 still true or confirmed, 5 no longer true, 2 partial, 1 stale, 1 unconfirmed, 2 carried or unverifiable. Six lines to `rancho-done-log.md`.
+- Intel card inserted in both improvement-plan files; `site/competitive-intelligence.html` re-rendered. Run-log: `run-logs/2026-11-30-competitive.md`.

@@ -2,6 +2,8 @@
 
 ## Active Blockers
 
+- **Lucky Arrow corporate page cannot be read by automation (opened 2026-12-01 by `rancho-competitive-weekly`, after 3 consecutive failed reads: 11/16, 11/23, 11/30).** `https://www.luckyarrowresort.com/corporate` is a client-rendered Wix page: a browser-header `curl` returns 200 with no body text, and the built-in browser render hung on 11/23 and again on 11/30 (the second time for about a day). **Do not retry the built-in browser on this URL.** Effect: the 10/16 figures ($545–650 pp/night, buyout from $19,500/night) are `STALE:2026-10-16` and must not be quoted. Search-level evidence (domain-restricted query, 11/30) finds no published per-person or buyout price on the new domain. Unblock: a person opens the page once, or a rendering scraper. Re-test: 2026-12-28, by `curl` only.
+
 - **GSC crawl gate — NARROWED 2026-08-18 to a single URL.** `/safari-tents-near-austin/` is still not indexed (**~114 days**). Re-verified live today: a `site:ranchomoonrise.com safari tents near austin` query returns 10 owned pages — `/accommodations/`, `/corporate-retreats/`, `/weddings/`, `/host-your-event/`, `/faqs/`, `/` and four blog URLs — and **never** the safari-tents page. The rest of the site indexes healthily. Needs Adam: URL Inspection → Request Indexing on that **one** URL. Do not re-submit the whole sitemap.
   - `/corporate-retreats/` is **RESOLVED** — indexed and ranking. Confirmed twice by two tasks (`rancho-competitive-weekly` 2026-08-17, `rancho-site-daily` 2026-08-18). Dropped from this ask after riding it for 8 consecutive reports.
 

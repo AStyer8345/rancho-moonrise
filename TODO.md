@@ -528,9 +528,21 @@ Blog cluster is now complete: 17/17 on `BlogPosting`, `BreadcrumbList`, `WebPage
 
 **CONTEXT.md hygiene (for the owning tasks):** trimmed 251 → 204 lines this run by collapsing 20 duplicate `site-daily` cruise-control entries + 9 stacked headers. Still over the 150-line cap in CLAUDE.md. The remaining bulk is 10 `review-monitor` and 5 `competitive-weekly` "Nth consecutive quiet sweep" entries — **those tasks should collapse their own history**; site-daily won't prune another task's records.
 
-## 📌 Competitive intel quick wins (refreshed 2026-11-23)
+## 📌 Competitive intel quick wins (refreshed 2026-11-30)
 
-**🔄 2026-11-23 refresh — supersedes the matching bullets below:**
+**🔄 2026-11-30 refresh — supersedes the matching bullets below:**
+- **1️⃣ The Knot description fix (Ashley or Adam, ~15 min).** 10th confirmed read. The brand answer read clean this week, but it did that once before (10/16) and went dirty again; the Knot listing itself is unchanged.
+- **2️⃣ Wed Society vendor profile is still an empty stub.** Their on-site-lodging article was republished 11/20, still omits Rancho, and ranks #1 on the 200-guest lodging query and #2 on `overnight event venue Austin`. Confirm cost first.
+- **3️⃣ WeddingWire owner login (~15 min).** `weddingwire.com/biz/rancho-moonrise/f38c5e35e5491216.html` still returns 403 to automation.
+- **4️⃣ Glamping Hub submission — ~32 weeks absent.** Glamping Hub sits directly above Rancho on two glamping queries.
+- **5️⃣ Hipcamp question for Ashley — 17th consecutive absence** from the curated list. The listing URL redirects to a category page.
+- **6️⃣ Wrong facts off-site:** The Knot says 300+ guests; Yodel says 34 acres; Hipcamp says 34 and 37. Site says 200 and 36.
+- **7️⃣ NEW — open `luckyarrowresort.com/corporate` in a normal browser once (~2 min)** and note whether any price is shown. Automation cannot read it (logged in `tasks/seo-aeo/BLOCKERS.md`). **Agents: do not render that page in the built-in browser; it hung two runs.**
+- **⚠️ Don't change title or H1** on `/blog/weekend-getaways-near-austin/`, `/blog/glamping-near-austin-texas/`, `/accommodations/`, `/blog/things-to-do-manor-tx/`. `/blog/pool-day-pass-austin/` is off this list; its 11/23 placement did not hold. (For `rancho-site-daily`.)
+- **⚠️ WATCH — re-read 12/7:** `corporate retreat venue Austin TX` (landing page absent, 1 read; the set is now Teamout, Offsite.io and Carter Creek listicles, none of which list Rancho). Baseline keywords 1 and 5 have each flipped twice in three weeks; don't act on one read of either. Lucky Arrow ResortPass day room $90 → $75 (1 read).
+- **🔥 NEEDS ADAM — the client-ops dashboard still has not deployed since 2026-09-29** (re-verified 2026-12-01: the live mirror's newest Intel card is September 28; `package.json` still pins Node `20.x`). The 11/30, 11/23, 11/16 and 10/16 cards are committed in `client-ops` and will appear on the first successful build. One-line engines bump, but it changes the runtime of `api/complete.js`, so it was not made from an unattended run.
+
+**🔄 2026-11-23 refresh (history):**
 - **1️⃣ The Knot description fix (Ashley or Adam, ~15 min).** 9th confirmed read. Still the only source of "20 luxury cabins and safari tents for up to 50 guests"; the sentence is still in the brand answer, and Yodel's 50-guest paraphrase is back.
 - **2️⃣ Wed Society vendor profile is still an empty stub.** Wed Society holds #1 and #2 on the 200-guest lodging query; its lodging article still omits Rancho. Confirm cost first.
 - **3️⃣ WeddingWire owner login (~15 min).** A listing URL surfaced this week (`weddingwire.com/biz/rancho-moonrise/f38c5e35e5491216.html`) but returns 403 to automation.
