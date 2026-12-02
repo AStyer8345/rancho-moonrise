@@ -69,6 +69,8 @@ The 4 accommodation files are literally 340×340 thumbnails masquerading as cont
 
 ## Last Worked On
 
+- 2026-12-02 — Horse blog 2/6 prepared: Horse Photoshoot Locations in Texas: A Planning Guide. Compares verified Austin-area/Richardson/Houston settings and covers photographer/horse scope, light, wardrobe, personal versus commercial use. Article, blog card/schema, route and sitemap only; CMS and other pages untouched. Track deployment in content/horse-blog-series.json.
+
 - 2026-11-25 — Horse blog 1/6: published and live-verified `/blog/where-to-ride-a-horse-in-austin/`. Location/booking guide with official operator sources, current Rancho details, actual horse image, blog card/schema, route and sitemap. Progress: `content/horse-blog-series.json`. Next topic: Horse Photoshoot Locations in Texas. No other page promotion or wedding-task changes.
 
 - 2026-12-01 — rancho-competitive-weekly published the 11/30 intel report and card (baseline 5/10; +glamping near Austin TX, −corporate venue keyword, −pool day pass).

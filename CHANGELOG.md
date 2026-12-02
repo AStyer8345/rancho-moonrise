@@ -2713,3 +2713,5 @@ Launch-blocker sweep and conversion sharpening across the primary pages, ahead o
 - Lucky Arrow corporate pricing: 3rd failed read, logged in `tasks/seo-aeo/BLOCKERS.md`. Built-in browser render of that page hung again (about a day), which is why research (11/30) and publish (12/1) dates differ.
 - Gate: 29 claims, 18 still true or confirmed, 5 no longer true, 2 partial, 1 stale, 1 unconfirmed, 2 carried or unverifiable. Six lines to `rancho-done-log.md`.
 - Intel card inserted in both improvement-plan files; `site/competitive-intelligence.html` re-rendered. Run-log: `run-logs/2026-11-30-competitive.md`.
+
+- 2026-12-02 — Horse blog 2/6 prepared: Horse Photoshoot Locations in Texas: A Planning Guide. Compares verified Austin-area/Richardson/Houston settings and covers photographer/horse scope, light, wardrobe, personal versus commercial use. Article, blog card/schema, route and sitemap only; CMS and other pages untouched. Track deployment in content/horse-blog-series.json.
