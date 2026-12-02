@@ -19,12 +19,15 @@
     {
       "number": 2,
       "topic": "Horse Photoshoot Locations in Texas",
-      "status": "deployment_pending",
+      "status": "published",
       "title": "Horse Photoshoot Locations in Texas: A Planning Guide",
       "url": "https://ranchomoonrise.com/blog/horse-photoshoot-locations-texas/",
       "path": "site/pages/horse-photoshoot-locations-texas.html",
       "publicationDate": "2026-12-02",
-      "preparedAt": "2026-12-02T08:14:48-06:00"
+      "preparedAt": "2026-12-02T08:14:48-06:00",
+      "publicationCommit": "258ba211619de1242d11bc4c3c8b45391f90e010",
+      "verifiedDate": "2026-12-02",
+      "verification": "HTTP 200 at canonical URL; expected article, JSON-LD, blog index and sitemap verified after Vercel deployment success."
     },
     {
       "number": 3,

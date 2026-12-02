@@ -2715,3 +2715,5 @@ Launch-blocker sweep and conversion sharpening across the primary pages, ahead o
 - Intel card inserted in both improvement-plan files; `site/competitive-intelligence.html` re-rendered. Run-log: `run-logs/2026-11-30-competitive.md`.
 
 - 2026-12-02 — Horse blog 2/6 prepared: Horse Photoshoot Locations in Texas: A Planning Guide. Compares verified Austin-area/Richardson/Houston settings and covers photographer/horse scope, light, wardrobe, personal versus commercial use. Article, blog card/schema, route and sitemap only; CMS and other pages untouched. Track deployment in content/horse-blog-series.json.
+
+- 2026-12-02 — Verified horse photoshoot guide live at canonical URL (HTTP 200), with correct December 2 publication date, valid JSON-LD, blog index link and sitemap entry after successful Vercel deployment. Marked topic 2 published; four remain.

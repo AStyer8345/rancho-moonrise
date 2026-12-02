@@ -17,3 +17,5 @@ Topic 2: Horse Photoshoot Locations in Texas: A Planning Guide
 - Only one article prepared. Progress status deployment_pending until live publication verified.
 
 - Prepublication validation passed: balanced HTML, one H1, existing fonts/CSS, BlogPosting/BreadcrumbList JSON-LD, route JSON, sitemap XML, blog-index links, series-state guards, inline JavaScript, and 12 article/source/image URLs HTTP 200. Horse/calendar anchors present. Main branch remained unchanged before commit.
+
+- Publication verified: Vercel success for 258ba211619de1242d11bc4c3c8b45391f90e010; canonical URL HTTP 200 with expected title, body, publication date, canonical and valid BlogPosting. Production blog card and sitemap entry verified. Topic 2 marked published; four topics remain. No other article published in this run. Wedding task untouched.
