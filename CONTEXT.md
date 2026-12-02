@@ -116,30 +116,30 @@ The 4 accommodation files are literally 340×340 thumbnails masquerading as cont
 
 ---
 
-## Key Metrics (updated November 25, 2026 — rancho-metrics-weekly)
+## Key Metrics (updated December 2, 2026 — rancho-metrics-weekly)
 
-**11/25 note:** extended search mode; rankings are single search-harness samples, not GSC. Published from a clean worktree off `origin/main` (the live dashboard's Metrics tab had been showing April 30 numbers because no metrics pull since then reached `origin/main`). The main checkout is still mid-rebase (detached HEAD since 9/18) and still needs Adam.
+**12/2 note:** extended search mode; rankings are single search-harness samples, not GSC. Published from a clean worktree off `origin/main`. The main checkout is still mid-rebase (detached HEAD since 9/18) and still needs Adam.
 
-| Metric | Value | Delta vs. 11/18 |
+| Metric | Value | Delta vs. 11/25 |
 |---|---|---|
-| Google reviews | **150 (4.8★)**, review-monitor live read 11/24. 17 of 150 replied (~11%); 2★ Samantha J. (new), 1★ Joaly S.C. and 1★ Stacey K. unanswered | +2 reviews, rating -0.1 (first time off 4.9) |
+| Google reviews | **152 (4.8★)**, review-monitor live read 12/1. 17 of 152 replied (~11%); 2★ Samantha J., 1★ Joaly S.C. and 1★ Stacey K. unanswered | +2 reviews (both 5★), rating held |
 | GBP performance | 9/29 manager card: 7,933 interactions / 10,359 monthly views | Needs dashboard export |
 | GBP description / hours / Q&A / chat | Unverified via search | — |
-| GBP weekly posts | Latest draft 11/23 not confirmed posted | — |
+| GBP weekly posts | Latest draft 11/30 not confirmed posted | — |
 | Instagram | ~13K (unverified) | Flat |
-| Facebook | 1,221 followers (unverified); 6 reviews / 86% (review-monitor 11/24) | Flat |
+| Facebook | 1,221 followers (unverified); 7 reviews / 88% (review-monitor 12/1) | +1 recommendation (dated Nov 20, missed on 11/24) |
 | TikTok | 1,408 (unverified) | Flat |
 | LinkedIn | 106 followers (unverified) | Flat |
-| The Knot | 8 / 4.5★ (review-monitor 11/24) | Flat |
-| Yelp | 2 / 4.5★ (review-monitor 11/24) | Flat |
-| Expedia | 8.4 (45), review-monitor 11/24 | Flat |
-| ResortPass | 9.5 (57), review-monitor first full read 11/24. Not a dashboard row | New read |
+| The Knot | 8 / 4.5★ (review-monitor 12/1) | Flat |
+| Yelp | 2 / 4.5★ (review-monitor 12/1) | Flat |
+| Expedia | 8.4 (45), review-monitor 12/1 | Flat |
+| ResortPass | 9.4 (57), review-monitor 12/1. Not a dashboard row | Score -0.1, count flat |
 | TripAdvisor | 0 reviews, unclaimed | Flat |
-| Hipcamp | Listing URL still redirects to the Texas category page (11/24) — looks delisted | Flat (second week) |
-| Google ranking (non-brand) | **7 / 10 in top 10**: safari tent **#3**, glamping w/ pool #5, ranch wedding venue #5, corporate retreat #6, glamping near austin #7, things to do Manor #7, bachelorette #7. Not ranked: wedding venue Manor, pool day pass, outdoor event venue | Held at 7 (4 up, 2 down one spot, 1 held) |
+| Hipcamp | Listing URL still redirects to the Texas category page (12/1) — looks delisted | Flat (third week) |
+| Google ranking (non-brand) | **7 / 10 in top 10**: safari tent #4, corporate retreat #5, glamping w/ pool #5, things to do Manor #6, glamping near austin #7, ranch wedding venue #7, bachelorette #8. Not ranked: wedding venue Manor, pool day pass, outdoor event venue | Held at 7 (2 up, 2 held, 3 down: safari tent #3 → #4, ranch wedding venue #5 → #7, bachelorette #7 → #8) |
 | AI engine citations | 3 / 10 (carried, unverified; not measurable this pull) | — |
-| Google indexed pages | 9+ (verified 11/25) | Held |
-| Next metrics update | December 2, 2026 | — |
+| Google indexed pages | 9+ (verified 12/2) | Held |
+| Next metrics update | December 9, 2026 | — |
 
 ---
 

@@ -1,5 +1,15 @@
 # Rancho Moonrise — Changelog
 
+## 2026-12-02
+
+- **rancho-metrics-weekly:** Refreshed improvement-plan metrics in both `brand/` and `site/` copies (extended search mode). Deltas are vs. 11/25.
+- **Rankings held at 7 / 10 in the top 10, but three slipped.** Up: "corporate retreat Austin" #6 → **#5**, "things to do Manor TX" #7 → **#6**. Held: "glamping near austin" #7, "glamping near austin with pool" #5. Down: "safari tent Austin TX" #3 → **#4**, "ranch wedding venue Austin" #5 → **#7**, "bachelorette party Austin ranch" #7 → **#8**. Still unranked: "wedding venue Manor TX", "pool day pass Austin", "outdoor event venue Austin". Single search-harness samples, not GSC positions.
+- `site:` returned 9 owned URLs.
+- Google reviews **150 → 152**, rating holds at 4.8 (both new reviews 5★), per review-monitor 12/1. 17 of 152 replied; no new replies. Facebook **6 → 7 (88%)** on a recommendation dated Nov 20 that the 11/24 read missed. Expedia 8.4 (45), Knot, Yelp flat. Hipcamp listing still redirects (third week). ResortPass 9.4 (57), not a tracked row.
+- Social follower counts not exposed in search: held, marked unverified. AI citations not measurable (3 / 10 carried, unverified). GBP health, GBP Performance and GSC still need a dashboard export.
+- Published from a clean worktree off `origin/main` (Metrics tab, "Last updated" line, Key Metrics section, this entry). The main checkout is still mid-rebase and was edited in place but not committed.
+- GOALS.md is outside the connected folders and was not read.
+
 ## 2026-11-25
 
 - **rancho-metrics-weekly:** Refreshed improvement-plan metrics in both `brand/` and `site/` copies (extended search mode). Deltas are vs. 11/18.
