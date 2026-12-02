@@ -2719,3 +2719,8 @@ Launch-blocker sweep and conversion sharpening across the primary pages, ahead o
 - 2026-12-02 — Verified horse photoshoot guide live at canonical URL (HTTP 200), with correct December 2 publication date, valid JSON-LD, blog index link and sitemap entry after successful Vercel deployment. Marked topic 2 published; four remain.
 
 - 2026-12-02 — rancho-site-daily: linked `/blog/horse-photoshoot-locations-texas/` in context from the riding guide and added it to the bachelorette post's Related Reading (`1f1e6fe`, live). Gate: 39/39 routes 200, JSON-LD and breadcrumbs intact, canary passes, `/safari-tents-near-austin/` still not surfacing. GSC not reachable; PageSpeed API 429.
+
+## 2026-12-02 — rancho-content-weekly: corporate-retreat-near-austin.html strengthened (3 of 4)
+- `/blog/corporate-retreat-near-austin/` gained a three-photo section ("Where the Agenda Actually Happens": barn exterior, pergola bench, barn at night), an `Ashley · Rancho Moonrise` author block with matching `BlogPosting.author`, and three published planning facts (40×60 ft barn plus 40×36 ft pavilion, WiFi in The Lodge, fire-pit rules). `dateModified` and sitemap `lastmod` → 2026-12-02. "in Manor, TX" removed from one body sentence.
+- Testimonial not added: T-001 still unapproved with no event date (140 days). TODO re-verified.
+- No new URLs. Queue and detail: `run-logs/strengthener-queue.md`. Next: `safari-tents-near-austin.html`.

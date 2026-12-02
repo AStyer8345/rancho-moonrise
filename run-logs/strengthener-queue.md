@@ -18,7 +18,7 @@ Priority: broken/placeholder assets first, then highest-impression landing pages
 | `bachelorette-party-austin-texas.html` | **2026-10-16** | ✅ **STRENGTHENED**: 3 of 4 elements (photos, author block, local detail). Testimonial still NEEDS ADAM (bachelorette is a listed coverage gap). |
 | `ranch-wedding-texas.html` | **2026-11-18** | ✅ **STRENGTHENED**: 3 of 4 elements (photos, author block, local detail). Testimonial still NEEDS ADAM (weddings are the top coverage gap). |
 | `wedding-venues-near-austin.html` | **2026-11-25** | ✅ **STRENGTHENED**: 3 of 4 elements (photos, author block, local detail). Testimonial still NEEDS ADAM (weddings are the top coverage gap). |
-| `corporate-retreat-near-austin.html` | — | Pending |
+| `corporate-retreat-near-austin.html` | **2026-12-02** | ✅ **STRENGTHENED**: 3 of 4 elements (photos, author block, local detail). Testimonial still NEEDS ADAM (T-001 is written for this page and is still unapproved). |
 | `safari-tents-near-austin.html` | — | Pending |
 | `things-to-do-near-austin-with-kids.html` | — | Pending |
 | `weekend-getaways-near-austin.html` | — | Pending |
@@ -345,3 +345,29 @@ Both hard stops re-verified live still true (`find brand site -iname "*testimoni
 **Left alone deliberately (already there, outside a content pass):** "2026 Saturday dates are booking fast" is stale in late November 2026 and needs Ashley's real availability. `reviewCount: 125` and "125+ Google reviews" lag the live 150. "in Manor, TX" appears in the AEO block and FAQ schema. The noise-curfew tour question is still unanswered for this ranch: it is the open private-event quiet-hours question from 8/19. `wordCount` in the schema was not recalculated.
 
 **Next run:** `corporate-retreat-near-austin.html`. T-001 is suggested for that page, so it is the first page where one approval would deliver all 4 elements.
+
+---
+
+### 2026-12-02 — corporate-retreat-near-austin.html — ✅ SHIPPED (run 18; ninth consecutive productive run)
+
+**Gates re-checked live:** GOALS.md `## Settled Decisions` still names Ashley as the byline, and `rancho-content-weekly` is still under Keep running. `brand/approved-testimonials.md` is unchanged: T-001 is still `UNAPPROVED` with `EVENT DATE: UNKNOWN`. This is the page T-001 was drafted for, so this run stopped at 3 of 4 on the one page where an approval would have made it 4 of 4. Testimonial is **NEEDS ADAM** (TODO updated, not duplicated).
+
+**Repo state:** the main checkout is still mid-rebase (detached at `5160813`). This run used a clean worktree (`rancho-moonrise-content-20261202`) cut from `origin/main` `b223c4f`. Before editing, the live `/blog/corporate-retreat-near-austin/` was byte-identical to `origin/main`.
+
+**Shipped (2 files: the page plus the sitemap `lastmod`):**
+- **3 real photos**, each opened and checked before alt text was written. The page had no body images:
+  - `event-rm-prickly-pear` (orphan, 1600×1200, already 4:3): the black metal Event Barn with the RM mark on the gable, wood pergola with bench seating, Adirondack chairs circled on the gravel, picnic tables under yellow umbrellas, white breeze-block wall, prickly pear in a limestone ring.
+  - `event-fringe-pergola` (also on `host-your-event.html`): the built-in bench under the pergola, small round tables, flagstone floor. It was dressed with paper fringe garlands for an event, and the alt text says so.
+  - `feature-event-barn` (also on `host-your-event.html`): guests at night outside the barn's glass wall, bistro lights through a tree. It is a social event, not a corporate one, and neither the alt text nor the caption claims otherwise.
+  - New section "Where the Agenda Actually Happens" after the article, using the existing `.features` / `.feature-card` grid. No new CSS. Two sources are portrait going into 4:3 crops. **Not seen rendered.**
+- **Named author block:** `Ashley · Rancho Moonrise` after the CTA. `BlogPosting.author` changed from Organization to Person (Ashley). `dateModified` changed 2026-05-26 → 2026-12-02.
+- **Local detail (verifiable, all already published):** Event Barn indoor room 40×60 ft plus a 40×36 ft covered pavilion (`weddings.html`); complimentary WiFi is in The Lodge (`faqs.html`, `corporate-retreats.html`), with a prompt to ask about coverage where sessions will run; fires out by midnight, paused under a Travis County burn ban, firewood sold at The Lodge (`policies.html`).
+- **Voice-rule fix:** "at Rancho Moonrise in Manor, TX puts your team" in the body copy lost "in Manor, TX". CONTEXT.md bans Manor as a location descriptor in copy.
+
+**Verification:** `npm run validate:site` passes. All 4 JSON-LD blocks parse; author and dateModified confirmed by parsing. `<section>` and `<div>` open/close counts balance. No banned filler words, no emoji. All 6 image variants exist.
+
+**Rejected during drafting:** `accom-firepit-adirondack` (a fire-pit circle, on theme) has a rental moving truck in the background that survives the 4:3 crop. `event-outdoor-bar-disco` and `event-rm-pm-logo` are still orphans; the first is a bar shot and the second duplicates the prickly-pear framing.
+
+**Left alone deliberately (already there, outside a content pass):** "in Manor, TX" remains in the AEO block and the matching FAQ schema (the two must change together; same call as the last two runs). `reviewCount: 125` / `ratingValue: 4.9` lag the live 152 / 4.8. "The ranch has handled everything from 30-person startup retreats to 150-person company celebrations" is not in the facts file and needs Ashley. The page does not say whether WiFi reaches the Event Barn; only The Lodge is published. `wordCount` was not recalculated.
+
+**Next run:** `safari-tents-near-austin.html`. If T-001 is approved with an event date first, return to this page and `host-your-event.html`: each needs only the quote to reach 4 of 4.
