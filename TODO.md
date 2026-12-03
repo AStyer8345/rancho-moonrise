@@ -460,6 +460,23 @@ The image (all sizes: 480/1024/1920/2560 + .jpg) is the **front of The Lodge**: 
 
 **Do not re-surface the old framing.** The pre-2026-07-15 version of this item asked you to either settle the byline or pause the task. Both are resolved — the task is correctly unpaused in GOALS.md → Keep running, and it is shipping. This item is now scoped only to the testimonial approval above.
 
+### NEEDS ADAM — From 2026-12-03 Bi-Weekly Audit
+
+Source: `site/audits/2026-12-03-business-audit.html`. Ordered by impact. Items 1–3 are one sitting, under an hour, and decide whether the next audit reads GBP back to C+ or better.
+
+1. **Answer the three low Google reviews (~15 min, needs Ashley's facts).** Samantha James 2★ (~11/22, photoshoot, no photos delivered; draft on hold in the 11/24 report until Ashley says who shot it and where the gallery is). Stacey Kawakami 1★ (~5 weeks, draft in the 10/27 report). Joaly Segura Cervantes 1★ (4+ months, draft in the 10/13 report). The 2★ took the rating 4.9 → 4.8. 17 of 152 replied.
+2. **Check Hipcamp and WeddingWire (~10 min).** Both listing URLs redirected to category pages again on 12/1, third weekly read. Log in to each. Until Hipcamp is confirmed live, approve removing the Hipcamp link from the homepage (it still points at that URL).
+3. **Fix the stuck main checkout (~15 min, with a session watching).** Detached HEAD mid-rebase since 9/18, now 185 commits behind `origin/main`. Untracked in it and not on the live repo: 10 review reports (9/29 → 12/1), 5 GBP post drafts, the 10/15 and 11/5 audits. Same path as before: abort the rebase, copy the untracked and modified files out, reset to `origin/main`, re-apply what is worth keeping. Don't pop `stash@{0}` blindly. Then clear the 35+ leftover `rancho-moonrise-*` worktree folders.
+4. **Approve the homepage review-count fix (~1 min to approve, 5 min to ship).** Hero "125+", reviews block "125", schema `reviewCount: 125` at 4.9. Live is 152 at 4.8. Open since 9/24.
+5. **Post the safe replies in one batch (~20 min).** Google 5★: Nashali Trujillo, Sydney, Cynthia Lopez, plus the 11/10 and October drafts. Facebook: Desert Darling Events. Expedia: four drafts from 11/17. The Knot: Haylee L., 280 days. Airbnb: Meridith (confirm the hot tub answer with Ashley first).
+6. **Claim TripAdvisor (`d33307272`) (~20 min).** 0 reviews, no photos, unclaimed. 238 days since baseline.
+7. **Supply the GA4 / GTM ID (~2 min).** `ga4MeasurementId: ''` still blank live 12/3.
+8. **GBP upkeep.** Photos last added 235 days ago (12/1 manager card): upload ten current ones, horses and fire pits included. Confirm in Publer whether anything has posted since 4/13; eleven drafts since 9/21, none marked posted.
+9. **Ashley decisions (one each):** event capacity (`/host-your-event/` says 200 and 1,000+, `/weddings/` title says 200, The Knot says 300+); whether wedding pricing is now public (dollar figures are live on `/weddings/`, VOICE-GUIDE still says tours only); how a horse photoshoot gets delivered to the guest.
+10. **Listing copy.** Take the banned adjective out of the Airbnb description (read 12/1) and recheck The Knot description (opening lines read clean 12/3; the 11/30 intel read still found the banned sentence and a fixed unit count).
+11. **Check why the 12/1 Tuesday wedding guide did not publish** (flagged by site-daily 12/3).
+12. **Carried, unchanged:** GSC indexing request on `/safari-tents-near-austin/`; trace one real inquiry form → draft and note the response time; corporate-retreat HoneyBook flow; $25–30 day pass test; screenshot the four social follower counts; approve testimonial T-001.
+
 ### NEEDS ADAM — From 2026-11-19 Bi-Weekly Audit
 
 Source: `site/audits/2026-11-19-business-audit.html`. Ordered by impact. The first three decide whether the next audit reads GBP back to B- and Operations back to B.

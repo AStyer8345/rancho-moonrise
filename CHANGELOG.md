@@ -1,5 +1,16 @@
 # Rancho Moonrise — Changelog
 
+## 2026-12-03
+
+- **rancho-biweekly-audit:** Published audit #5, `site/audits/2026-12-03-business-audit.html`. Covers 14 days since 11-19.
+- **Grades:** Website A (flat), GBP **C+ → C**, Social B- (unverified), Reviews D (flat), Booking B+ (flat), HoneyBook B (unverified), Operations B- (flat).
+- **Why GBP dropped:** new 2★ (~11/22) took the rating 4.9 → 4.8 and has no reply; both older 1★ reviews still unanswered; 17 of 152 replied; eleven post drafts since 9/21 with none confirmed posted; photos last added 235 days ago (12/1 manager card).
+- **What held the rest:** 50 commits since 11-19. `/horses/` published and in the main menu (Ashley, 11/23), four wedding FAQs, three new guides, dead video cards removed, sitemap 35 → 39. Search 7 / 10 (12/2 pull). Weekly metrics now publish from a clean worktree, so the live dashboard is current.
+- **None of the three 11-19 bets happened:** main checkout still mid-rebase (76 days, 185 commits behind `origin/main`), 1★ replies unposted, Hipcamp and WeddingWire listing URLs still redirect (12/1, third week).
+- **Live checks 12/3:** both domains 200 from Vercel; homepage still "125+" / `reviewCount: 125` / 4.9 (live 152 / 4.8); `ga4MeasurementId` blank; `/host-your-event/` still says 200 and 1,000+; homepage still links to the Hipcamp listing; Cloudbeds 200; ResortPass 9.4 / 57, $15 / $20; The Knot 8 / 4.5, capacity 300+; TripAdvisor 0, unclaimed. Extended search: wedding query 0 owned URLs, pool-glamping 3, ranch corporate retreat 5. Not readable: Instagram, WeddingWire (403), GBP dashboard, GSC, Publer, HoneyBook.
+- Audits tab card added above 11-19 in both improvement-plan copies. April 9 baseline audit and its gold card untouched. New items in `TODO.md` under "NEEDS ADAM — From 2026-12-03 Bi-Weekly Audit".
+- Published from worktree `../rancho-moonrise-audit-20261203` off `origin/main`. Main checkout left untouched apart from a copy of the audit HTML in `site/audits/` so the next gate reads the right date. GOALS.md is outside the connected folders and was not read.
+
 ## 2026-12-02
 
 - **rancho-metrics-weekly:** Refreshed improvement-plan metrics in both `brand/` and `site/` copies (extended search mode). Deltas are vs. 11/25.

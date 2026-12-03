@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Rancho Moonrise — Bi-Weekly Business Audit (December 3, 2026)</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital@0;1&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', sans-serif; background: #FAF7F2; color: #2D2A26; line-height: 1.7; }
+  .container { max-width: 900px; margin: 0 auto; padding: 40px 24px; }
+  h1 { font-family: 'Lora', serif; font-size: 2.4rem; color: #B6603F; margin-bottom: 8px; }
+  .subtitle { font-size: 0.95rem; color: #8B7D6B; margin-bottom: 48px; }
+  h2 { font-family: 'Lora', serif; font-size: 1.6rem; color: #2D2A26; margin-top: 56px; margin-bottom: 20px; padding-bottom: 8px; border-bottom: 2px solid #B6603F; }
+  h3 { font-size: 1.1rem; font-weight: 600; margin-top: 28px; margin-bottom: 10px; color: #B6603F; }
+  p { margin-bottom: 14px; font-size: 0.95rem; }
+  .grade-card { display: flex; align-items: center; gap: 20px; background: #fff; border-radius: 10px; padding: 20px 24px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+  .grade { font-size: 2rem; font-weight: 700; min-width: 56px; text-align: center; border-radius: 8px; padding: 8px 12px; color: #fff; }
+  .grade-a { background: #31735A; }
+  .grade-b { background: #6B8E5B; }
+  .grade-c { background: #C9842B; }
+  .grade-d { background: #D4714E; }
+  .grade-f { background: #B6603F; }
+  .grade-label { flex: 1; }
+  .grade-label strong { display: block; font-size: 1rem; margin-bottom: 2px; }
+  .grade-label span { font-size: 0.85rem; color: #8B7D6B; }
+  .delta { font-size: 0.78rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; margin-left: 8px; }
+  .delta-up { background: #E8F5E9; color: #2E7D32; }
+  .delta-flat { background: #F5F2EC; color: #8B7D6B; }
+  .delta-down { background: #FFEBEE; color: #C62828; }
+  .rec-box { background: #fff; border-left: 4px solid #B6603F; border-radius: 0 8px 8px 0; padding: 18px 22px; margin-bottom: 16px; }
+  .rec-box.green { border-left-color: #31735A; }
+  .rec-box.amber { border-left-color: #C9842B; }
+  .rec-box strong { color: #2D2A26; }
+  .rec-box p { margin-bottom: 0; font-size: 0.9rem; }
+  .tag { display: inline-block; font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.5px; margin-right: 6px; }
+  .tag-quick { background: #E8F5E9; color: #2E7D32; }
+  .tag-medium { background: #FFF8E1; color: #F57F17; }
+  .tag-major { background: #FFEBEE; color: #C62828; }
+  .summary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px; }
+  @media (max-width: 600px) { .summary-grid { grid-template-columns: 1fr; } h1 { font-size: 1.8rem; } }
+  .stat-card { background: #fff; border-radius: 10px; padding: 20px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+  .stat-card .num { font-size: 2.2rem; font-weight: 700; color: #B6603F; }
+  .stat-card .label { font-size: 0.8rem; color: #8B7D6B; margin-top: 4px; }
+  .toc { background: #fff; border-radius: 10px; padding: 24px; margin-bottom: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+  .toc a { color: #B6603F; text-decoration: none; font-size: 0.9rem; display: block; padding: 4px 0; }
+  .toc a:hover { text-decoration: underline; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.88rem; }
+  th, td { padding: 10px 14px; text-align: left; border-bottom: 1px solid #E8E0D4; }
+  th { font-weight: 600; color: #8B7D6B; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.5px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Rancho Moonrise — Bi-Weekly Business Audit</h1>
+<p class="subtitle">December 3, 2026 &middot; Published audit #5 &middot; Grades measured against 2026-04-09 baseline &middot; 14 days since the November 19 audit</p>
+
+<div class="summary-grid">
+  <div class="stat-card"><div class="num">7 / 10</div><div class="label">Tracked non-brand keywords with Rancho in the top 10. Held from 11/19 (0 / 10 at baseline)</div></div>
+  <div class="stat-card"><div class="num">17 of 152</div><div class="label">Google reviews with an owner reply. Three low reviews (2★, 1★, 1★) are unanswered and the rating slipped to 4.8</div></div>
+  <div class="stat-card"><div class="num">76</div><div class="label">Days the main repo checkout has been stuck. It is 185 commits behind the live site</div></div>
+  <div class="stat-card"><div class="num">0</div><div class="label">TripAdvisor reviews. Still unclaimed, 238 days after baseline</div></div>
+</div>
+
+<div class="toc" style="margin-top: 32px;">
+<strong style="font-size: 0.85rem; color: #8B7D6B; text-transform: uppercase; letter-spacing: 0.5px;">Contents</strong>
+<a href="#scorecard">1. Grade Matrix — Baseline vs Current</a>
+<a href="#website">2. Website</a>
+<a href="#gbp">3. Google Business Profile</a>
+<a href="#social">4. Social Media</a>
+<a href="#reviews">5. Reviews</a>
+<a href="#booking">6. Booking Flow</a>
+<a href="#honeybook">7. HoneyBook</a>
+<a href="#operations">8. Operations</a>
+<a href="#bottom">9. Bottom Line</a>
+</div>
+
+<!-- ===== SCORECARD ===== -->
+<h2 id="scorecard">1. Grade Matrix — Baseline vs Current</h2>
+
+<div class="grade-card"><div class="grade grade-a">A</div><div class="grade-label"><strong>Website <span class="delta delta-flat">B → A (flat since 9/24)</span></strong><span>Another steady two weeks. Ashley published a Horses page and put it in the main menu, four wedding FAQs went live, and three new guides shipped. Search held at 7 of 10 tracked keywords in the top 10. Held at A, not higher, by the same visible defects: the homepage still says "125+" reviews against a real 152, the event pages still give two capacities, and the safari tents page is still missing from Google.</span></div></div>
+<div class="grade-card"><div class="grade grade-c">C</div><div class="grade-label"><strong>Google Business Profile <span class="delta delta-down">D → C (down from C+ on 11/19)</span></strong><span>Regression, second audit in a row. A new 2★ landed around 11/22 and pulled the rating from 4.9 to 4.8, the first drop since baseline. It has no reply. Neither do the two older 1★ reviews. Still 17 replies, now across 152 reviews. No post confirmed live since April and no new photos in 235 days.</span></div></div>
+<div class="grade-card"><div class="grade grade-b">B-</div><div class="grade-label"><strong>Social Media <span class="delta delta-flat">B- → B- (unverified)</span></strong><span>No platform count could be read again. Carried: Instagram ~13K, Facebook 1,221, TikTok 1,408, LinkedIn 106. Nothing shows the funnel gaps closed.</span></div></div>
+<div class="grade-card"><div class="grade grade-d">D</div><div class="grade-label"><strong>Review Platforms <span class="delta delta-flat">F → D (flat since 9/24)</span></strong><span>Small gains came in on their own: one Facebook recommendation from a wedding vendor, one Airbnb 5★. Nothing was answered anywhere. TripAdvisor is still unclaimed at zero. The Hipcamp and WeddingWire listings still redirect, three weeks running. The Knot 1★ is at 280 days without a reply.</span></div></div>
+<div class="grade-card"><div class="grade grade-b">B+</div><div class="grade-label"><strong>Booking Flow <span class="delta delta-flat">C+ → B+ (flat since 9/24)</span></strong><span>Cloudbeds and ResortPass both resolve and no outage was logged this cycle. The Horses page adds a new inquiry path. Offsetting that: the homepage still links to the Hipcamp listing that redirects, no dated events are on the site, and nobody has traced a real inquiry end to end.</span></div></div>
+<div class="grade-card"><div class="grade grade-b">B</div><div class="grade-label"><strong>HoneyBook <span class="delta delta-flat">B → B (unverified)</span></strong><span>No evidence of any change. Fifth published audit in a row. Still no corporate, private-event, or glamping flow, and horse experiences now make a fourth offering with none.</span></div></div>
+<div class="grade-card"><div class="grade grade-b">B-</div><div class="grade-label"><strong>Operations <span class="delta delta-flat">C → B- (flat since 11/19)</span></strong><span>One real fix: weekly metrics now publish from a clean copy of the repo, so the live dashboard is current for the first time since September. The cause is untouched. The main checkout is still stuck, and review reports and post drafts still land only there.</span></div></div>
+
+<!-- ===== WEBSITE ===== -->
+<h2 id="website">2. Website</h2>
+
+<div class="rec-box green">
+<strong>Search Held:</strong>
+<p>The 12/2 metrics pull put 7 of 10 tracked non-brand keywords in the top 10, the same count as 11/19. Safari tent #4, corporate retreat #5, glamping with pool #5, the local things-to-do guide #6, glamping near Austin #7, ranch wedding venue #7, bachelorette #8. Inside that, three slipped a spot or two since 11/25 and two moved up. Still unranked: pool day pass, outdoor event venue, and the local wedding-venue term. These are single search samples, not Search Console positions. Today's extended search matched the pattern: the pool-glamping query returned three owned URLs, the ranch corporate-retreat query returned five, and "best wedding venues near Austin Texas 2026" returned none. The separate weekly intel read went the other way, 6 of 10 down to 5 of 10 on its own keyword set, after the corporate landing page dropped off one venue query.</p>
+</div>
+
+<div class="rec-box green">
+<strong>What Shipped in 14 Days:</strong>
+<p>50 commits landed on the live site since the last audit. Ashley built and published <code>/horses/</code> on 11/23 from the admin: rides, horses plus Pilates, private parties, photoshoots, five of her own photos, and a spot in the main menu on desktop and mobile. She also published four wedding FAQs the same day (rain plan, lodging, private buyout, one day versus a full weekend). Three guides went out: a wedding rain-plan guide (11/24), where to ride a horse in Austin (11/25), and horse photoshoot locations (12/2). The three dead video cards flagged last audit were removed the same day. Live today: both domains return 200 from Vercel, the sitemap lists 39 URLs (35 on 11/19), first byte in about 0.2 seconds.</p>
+</div>
+
+<div class="rec-box amber">
+<strong>Defects a Visitor Can See Today:</strong>
+<p>(1) The homepage hero says "125+ Google reviews," the reviews block says "125," and the schema says <code>reviewCount: 125</code> at 4.9. The live profile is 152 at 4.8. First flagged 9/24, 70 days ago. (2) <code>/host-your-event/</code> says "up to 200 guests" three times and "up to 1,000+ guests" twice. The wedding page title says "Up to 200 Guests." The Knot says 300+. (3) <code>/safari-tents-near-austin/</code> loads fine and is still missing from Google, checked again this morning. (4) <code>/videos/</code> is down to a single video now that the dead cards are gone. (5) The wedding page shows dollar figures. The voice guide (last updated 4/23) still says wedding prices are not public. One of the two is out of date. (6) The Tuesday wedding guide series skipped 12/1. No post for that date exists.</p>
+</div>
+
+<div class="rec-box">
+<strong>Next Actions:</strong>
+<p>1) Change the three review-count spots to 152 and the rating to 4.8 (code fix, 5 minutes once approved). 2) Ashley picks one event capacity and confirms the wedding pricing call, then the guide and pages get aligned. 3) Request indexing on the safari tents page in Search Console. 4) Check why the 12/1 wedding guide did not publish.</p>
+</div>
+
+<!-- ===== GBP ===== -->
+<h2 id="gbp">3. Google Business Profile</h2>
+
+<div class="rec-box green">
+<strong>Guests Keep Showing Up:</strong>
+<p>The review monitor loaded all 152 Google reviews live on 12/1: 142 five-star, 5 four-star, 1 two-star, 4 one-star. That is four more than 11/19 and 25 more than the 127 at baseline, with no removals. The two newest are both 5★. One names Monet for the tour she gave. The other hosted an engagement party. The manager card that day read "7 new customer reviews."</p>
+</div>
+
+<div class="rec-box amber">
+<strong>The Rating Dropped and Nobody Answered:</strong>
+<p>A 2★ from Samantha James arrived around 11/22 about a photoshoot: seven minutes of shooting and no photos delivered. The rating went from 4.9 to 4.8. It was the fourth review a visitor saw on Newest sort as of 12/1, and it has no reply. The draft is on hold until Ashley confirms who shot the session and where the gallery is. The two 1★ reviews from last audit are still unanswered too: Stacey Kawakami (about five weeks) and Joaly Segura Cervantes (past four months). Reply count is unchanged at 17 of 152, about 11%. More than 25 drafts are written. None are posted.</p>
+</div>
+
+<div class="rec-box amber">
+<strong>Posts and Photos Are Both Stale:</strong>
+<p>Two more weekly post drafts were written (11/23 and 11/30). That makes eleven since 9/21, none marked posted, and nothing confirmed live through Publer since 4/13. The 12/1 manager card said photos were last added 235 days ago. The 11/30 draft is a fire-pit post that needs two facts checked before it goes out: cabin heat and no burn ban. Description, hours, Q&amp;A and chat have not been re-read directly.</p>
+</div>
+
+<div class="rec-box">
+<strong>Next Actions:</strong>
+<p>1) Ask Ashley about the Samantha James session, get her the gallery, then post the reply. This one is costing the most right now. 2) Post the two 1★ replies after Ashley confirms the facts (drafts: 10/13 and 10/27 review reports). 3) Post the three safe 5★ replies from the 11/24 and 12/1 reports, then batch the rest. 4) Upload ten current photos. Horses and fire pits are both new since April.</p>
+</div>
+
+<!-- ===== SOCIAL ===== -->
+<h2 id="social">4. Social Media</h2>
+
+<table>
+<tr><th>Platform</th><th>Baseline (04-09)</th><th>Prior (11-19)</th><th>Current (12-03)</th></tr>
+<tr><td>Instagram</td><td>13,300 followers / 279 posts</td><td>~13K carried</td><td>~13K carried. Not readable today</td></tr>
+<tr><td>Facebook</td><td>~500 (stale est.)</td><td>1,221 carried</td><td>1,221 carried. Reviews tab read 12/1: 7 / 88%</td></tr>
+<tr><td>TikTok</td><td>Activity unclear</td><td>1,408 carried</td><td>1,408 carried, unverified</td></tr>
+<tr><td>LinkedIn</td><td>"Page exists"</td><td>106 carried</td><td>106 carried, unverified</td></tr>
+</table>
+
+<div class="rec-box">
+<strong>Nothing Measured, Nothing Claimed:</strong>
+<p>Instagram refused an automated read again today, and search still surfaces look-alike accounts next to Rancho's. Every follower number in the table is carried from September. The grade holds at B- because nothing in the repo or logs shows the three baseline gaps closing: no conversion pass on the Linktree, no venue walkthrough video, no email capture from social. One thing did change that social could use. The Horses page gives the feed a new subject with real photos behind it.</p>
+</div>
+
+<div class="rec-box">
+<strong>Next Actions:</strong>
+<p>1) Screenshot the four follower counts from the apps so the next audit has real numbers. Two minutes. 2) Put Book a Stay, Plan a Wedding, Horses, Pool Passes and Events at the top of the Linktree. 3) Shoot one walkthrough video. <code>/videos/</code> has one video left and needs it.</p>
+</div>
+
+<!-- ===== REVIEWS ===== -->
+<h2 id="reviews">5. Reviews</h2>
+
+<table>
+<tr><th>Platform</th><th>Baseline</th><th>Prior (11-19)</th><th>Current (12-03)</th></tr>
+<tr><td>Google</td><td>127 / 4.9★</td><td>148 / 4.9★, 17 replied</td><td><strong>152 / 4.8★</strong>, 17 replied (live 12/1)</td></tr>
+<tr><td>Expedia</td><td>8.0, few</td><td>8.4 / 45</td><td>8.4 / 45 (12/1). 4 drafts, none posted</td></tr>
+<tr><td>ResortPass</td><td>Not tracked</td><td>9.4 / 57</td><td>9.4 / 57 (live today). Newest review is dated Sep 16</td></tr>
+<tr><td>The Knot</td><td>~3–5 positive</td><td>8 / 4.5★, 1★ at 266 days</td><td>8 / 4.5★ (live today). 1★ now <strong>280 days</strong> unreplied</td></tr>
+<tr><td>Facebook</td><td>5.0 (5)</td><td>6 / 86%</td><td><strong>7 / 88%</strong> (12/1). New vendor recommendation; older negative still unanswered</td></tr>
+<tr><td>Airbnb</td><td>Not tracked</td><td>4.75 / 4</td><td><strong>4.8 / 5</strong> (12/1). New 5★, unanswered</td></tr>
+<tr><td>Yelp</td><td>5.0 (1)</td><td>4.5 / 2</td><td>4.5 / 2 (12/1)</td></tr>
+<tr><td>TripAdvisor</td><td>0, unclaimed</td><td>0, unclaimed</td><td>0, unclaimed, no photos (live today)</td></tr>
+<tr><td>Hipcamp</td><td>Listed, 0 reviews</td><td>Listing URL redirects</td><td>Still redirects to a category page (12/1). Third week</td></tr>
+<tr><td>WeddingWire</td><td>Listing exists</td><td>Listing URL lands on a category page</td><td>Still redirects (12/1). Refused an automated read today</td></tr>
+</table>
+
+<div class="rec-box green">
+<strong>Two Small Wins, Both Unprompted:</strong>
+<p>Desert Darling Events, a wedding vendor, recommended Rancho on Facebook on 11/20 and said the team makes a wedding day easier. An Airbnb guest left 5★ in mid-November after one night in a safari tent. She also noted the hot tub was not hot yet and the shower ran lukewarm. Both have a reply drafted in the 12/1 report. The Airbnb note is worth passing to maintenance either way.</p>
+</div>
+
+<div class="rec-box amber">
+<strong>Two Listings Still Look Gone:</strong>
+<p>The Hipcamp and WeddingWire URLs both redirected to category pages in a real browser on 12/1, the third straight weekly read. Nobody has logged in to either to find out why. If both are down, Rancho has been off a glamping channel and a wedding channel for at least three weeks without anyone deciding that.</p>
+</div>
+
+<div class="rec-box amber">
+<strong>Off-Voice Copy on Listings Rancho Controls:</strong>
+<p>The Airbnb listing description uses the banned adjective (read 12/1). On The Knot, the opening lines read clean today and the capacity says 300+, but the 11/30 intel read still found the banned sentence and a fixed count of cabins and tents in the text search engines quote. Haylee L.'s 1★ there has had no reply since February 26. That is 280 days. A reply is written.</p>
+</div>
+
+<div class="rec-box">
+<strong>Why It Stays D:</strong>
+<p>The proof is real and spread out: 152 on Google, 45 on Expedia, 57 on ResortPass. That keeps it off F. It stops at D because none of it is managed, and the cheapest fix on the list, claiming TripAdvisor, has been open for 238 days. ResortPass has had no new review since mid-September. That fits the off season, but it also means the last three a visitor reads mention thin shade, too few loungers, and WiFi that was not available.</p>
+</div>
+
+<div class="rec-box">
+<strong>Next Actions:</strong>
+<p>1) Log in to Hipcamp and WeddingWire and find out whether the listings are paused, removed, or moved. 2) Claim TripAdvisor (listing <code>d33307272</code>). About 20 minutes, free. 3) Post the Knot reply, the Facebook vendor reply, and the four Expedia drafts. 4) Take the banned adjective out of the Airbnb and Knot descriptions.</p>
+</div>
+
+<!-- ===== BOOKING ===== -->
+<h2 id="booking">6. Booking Flow</h2>
+
+<div class="rec-box green">
+<strong>What Works:</strong>
+<p>The Cloudbeds reservation link returned 200 today and is still the Book Now target sitewide. ResortPass is live at Half-Day $15 and Day Pass $20, pool open 10 to 6 daily, 9.4 on 57 reviews. No outage was logged this cycle. The new Horses page carries its own inquiry section, so rides, horse parties and photoshoots now have a front door. The four wedding FAQs answer the questions couples ask before a tour: rain, lodging, buyout, and how long they get the ranch.</p>
+</div>
+
+<div class="rec-box amber">
+<strong>What Slipped or Stayed Open:</strong>
+<p>The homepage still links out to the Hipcamp listing, the same URL the review monitor watched redirect to a category page on 12/1. That is a dead end on the front page. The homepage and events page carry no dated events in the page itself, only event types and a pointer to the calendar. The 2★ on Google is itself a booking-flow signal: a photoshoot ended with no photos, and the Horses page now sells photoshoots. Inquiry response time is still unmeasured. Nobody has traced one real inquiry from the form to Ashley's draft, open since 9/24.</p>
+</div>
+
+<div class="rec-box">
+<strong>Still Unused:</strong>
+<p>The day pass is $20 against a competitor's $35 on the same platform, with Rancho rated higher (9.4 against 9.2, per the 11/30 intel read). "Pool day pass Austin" is still out of the top 10. Winter is the time to settle price and page before the pool season starts.</p>
+</div>
+
+<div class="rec-box">
+<strong>Next Actions:</strong>
+<p>1) Remove or replace the homepage Hipcamp link until the listing is confirmed live. 2) Ashley traces one real recent inquiry from form to draft and notes how long the reply took. 3) Add real winter dates or a holiday-party call to action to the calendar. 4) Write down how a horse photoshoot gets delivered, so the next guest gets her photos.</p>
+</div>
+
+<!-- ===== HONEYBOOK ===== -->
+<h2 id="honeybook">7. HoneyBook</h2>
+
+<div class="rec-box">
+<strong>No Change, and No Way to Check:</strong>
+<p>Nothing in the repo, the logs, or the run history touches HoneyBook. The grade is carried, not confirmed. There is still no flow for corporate retreats, private events, or glamping packages. The wedding flow and bar tiers are assumed unchanged since April.</p>
+</div>
+
+<div class="rec-box amber">
+<strong>The Site Keeps Adding Offers the Pipeline Can't Catch:</strong>
+<p>Corporate retreat holds #5 on the tracked keyword and today's search returned five Rancho URLs for a ranch retreat query. Private events are about 46% of revenue. Now horse rides, horse parties and photoshoots are live with an inquiry form too. Every one of those ends in an email thread with no proposal, no contract step, and no follow-up clock. The photoshoot complaint on Google is what that looks like from the guest's side.</p>
+</div>
+
+<div class="rec-box">
+<strong>Next Actions:</strong>
+<p>1) Clone the wedding flow into a corporate-retreat flow (day vs overnight, bar tiers, policy language). 2) Link it from <code>/corporate-retreats/</code> as the main call to action. 3) Send one screenshot of the HoneyBook pipeline so the next audit grades it on evidence.</p>
+</div>
+
+<!-- ===== OPERATIONS ===== -->
+<h2 id="operations">8. Operations</h2>
+
+<div class="rec-box green">
+<strong>What Improved:</strong>
+<p>Weekly metrics started publishing from a clean copy of the repo on 11/25. Before that, the live dashboard was still showing April 30 numbers. It now shows 12/2. Ashley took the Horses page from draft to published to main menu in one day through the admin, with a string of follow-up layout edits the same day. The daily site task, weekly content, weekly intel and this audit all ship from clean copies and verify live.</p>
+</div>
+
+<div class="rec-box amber">
+<strong>The Stuck Checkout Is Still Stuck:</strong>
+<p>The main repo folder has been a detached HEAD mid-rebase since 9/18. That is 76 days, and it is now 185 commits behind the live site (134 on 11/19). The review monitor and the weekly post task still write only into it. Ten review reports (9/29 through 12/1) and five post drafts sit there untracked. The newest review report on the live repo is from May. The workaround is also leaving a trail: more than 35 leftover working folders now sit next to the repo, up from about 20.</p>
+</div>
+
+<div class="rec-box">
+<strong>Still Open — Structural:</strong>
+<p><code>ga4MeasurementId</code> is still blank in <code>main.js</code>, confirmed live today. No conversion data exists for any channel. The Vercel GitHub token is still broad-scoped. Search Console has no API access and the PageSpeed check has been rate-limited since 11/13, so there is no speed read this cycle. One guest testimonial has been waiting on approval since July. The bar manager role is unfilled. Nothing new is recorded on the Paul and Donna step-away or Exhibit A since April 23, which still blocks the buyout model.</p>
+</div>
+
+<div class="rec-box">
+<strong>Next Actions:</strong>
+<p>1) Fix the checkout: abort the rebase, save the uncommitted and untracked files, reset to <code>origin/main</code>, then re-apply what is worth keeping. About 15 minutes with a session watching. 2) Paste in a GA4 ID. 3) Clear the old working folders. 4) Get Nancy's read on governance so Exhibit A can move.</p>
+</div>
+
+<!-- ===== BOTTOM LINE ===== -->
+<h2 id="bottom">9. Bottom Line</h2>
+
+<p>Two weeks, same split. The site moved and the listings did not. Ashley shipped a Horses page and four wedding FAQs on her own, three guides went out, and search held at 7 of 10. That keeps Website at A and Booking at B+.</p>
+
+<p>The last audit named three things: fix the checkout, post the 1★ replies, find out what happened to Hipcamp and WeddingWire. None of the three happened. In the meantime a 2★ arrived, went unanswered, and took the Google rating from 4.9 to 4.8. That is why Google Business Profile drops again, to C. Operations holds at B- only because the metrics task found a way around the stuck checkout. Reviews holds at D. The carried list is unchanged: TripAdvisor unclaimed, homepage review count wrong, safari tents page unindexed, GA4 blank.</p>
+
+<p><strong>The bet for the next audit:</strong> one sitting, in this order. Answer the 2★ and the two 1★ reviews with Ashley's facts. Log in to Hipcamp and WeddingWire. Fix the checkout. That is under an hour, and it reads GBP back to C+ or better and gives Reviews a real shot at C. Skip it again and the next audit is this one with bigger numbers, heading into the months when couples are touring venues.</p>
+
+<p style="margin-top: 32px; padding-top: 24px; border-top: 1px solid #E8E0D4; font-size: 0.8rem; color: #8B7D6B;">
+Audit prepared December 3, 2026 &middot; Sources: /audits/2026-04-09-business-audit.html (baseline), /audits/2026-11-19-business-audit.html (prior), CONTEXT.md / CHANGELOG.md / TODO.md on origin/main (through 12/3), review-monitor report 12/1, weekly metrics 12/2, competitive-weekly 11/30, site-daily 11/19–12/3, post drafts 11/23 and 11/30, plus live checks on 12/3: HTTP status and server headers for ranchomoonrise.com and rancho-moonrise.vercel.app, homepage review-count copy and schema, sitemap count, GA4 config in main.js, capacity copy on /host-your-event/ and /weddings/, /videos/, the events page, homepage outbound booking links, the Cloudbeds link, and direct reads of ResortPass, The Knot and TripAdvisor. Search checks ran in extended mode for "best wedding venues near Austin Texas 2026", "best glamping near Austin Texas with pool" and "corporate retreat venue near Austin ranch". Not readable: Instagram, Facebook followers, TikTok, LinkedIn, WeddingWire (403), Hipcamp (no usable automated read), the GBP dashboard, Search Console, Publer, HoneyBook, PageSpeed. Figures from those are carried and marked.
+</p>
+
+</div>
+</body>
+</html>
