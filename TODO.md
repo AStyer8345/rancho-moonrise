@@ -11,7 +11,7 @@
 - [x] 2026-11-17 — Publish wedding weekend and lodging checklist articles to the blog only; add blog discovery, metadata, routes and sitemap. Six additional Tuesday publications scheduled November 24–December 29, with ChatGPT notifications for Ashley.
 
 - [x] 2026-11-04 — Remove Off The Grid from shared desktop/mobile navigation at Ashley's request.
-Last updated: 2026-12-04 (rancho-site-daily — stale `?month=` parameter removed from eight Calendly tour and planning-call links (`0453795`). Follow-ups unchanged: each Tuesday wedding post through 12/29 gets a `/weddings/` Related Reading link and a title-length check (no 12/01 post on `origin/main`); each remaining horse-series post (4 to go) gets at least one inbound link beyond the blog index. When a Calendly link is pasted into a page, cut everything from `?month=` onward. Run-log: `run-logs/2026-12-04-seo.md`.)
+Last updated: 2026-12-05 (rancho-site-daily — stale 2026 availability lines and form date examples replaced on five pages (`4191b58`). Follow-ups unchanged: each Tuesday wedding post through 12/29 gets a `/weddings/` Related Reading link and a title-length check (no 12/01 post on `origin/main`); each remaining horse-series post (4 to go) gets at least one inbound link beyond the blog index. New, below: two seasonal posts need facts before they can be refreshed. Run-log: `run-logs/2026-12-05-seo.md`.)
 
 Prior: 2026-12-03 (rancho-site-daily — "Manor" removed as a location descriptor from four blog FAQ answers and their FAQ schema. Follow-ups unchanged: each Tuesday wedding post through 12/29 gets a `/weddings/` Related Reading link and a title-length check (the 12/01 post has not appeared on `origin/main`; nothing to link yet); each remaining horse-series post (4 to go) gets at least one inbound link beyond the blog index. After a `sync-cms-copy.py --write` that touches an FAQ answer, check the FAQ schema by hand. Ashley's call, not done: links from `/horses/` to the two horse guides. Capacity and breakfast-tacos questions below are still open. Run-log: `run-logs/2026-12-03-seo.md`.)
 
@@ -102,6 +102,13 @@ Found 2026-09-09 by `rancho-site-daily`; landed the same day by `rancho-review-m
 - **2026-09-27 (RUN_081): the agent's automated paths are exhausted.** Blocker `airbnb-review-text` is open (3 of 3): the public API returns 404, the reviews query is lazy-loaded, and the in-app browser hangs in unattended runs. A human look in the host dashboard is now the only free path. The alternative is a paid rendering scraper, which is your call.
 - [ ] (low) Swimply: is `swimply.com/pooldetails/54117` ("Rancho Moonrise Pool") still active? It shows in search but the page 404s. If it's live, it is another review surface. Added 2026-09-25 by RUN_080.
 - Context: this surface was carried as "403 / can't confirm it's ours" for 72 runs. It healed unnoticed; `site/improvement-plan.html:2207` was already linking it as "Live". Blocker `airbnb-listing-existence` is RESOLVED; `airbnb-review-text` is a new WATCH (1 of 3). Do not re-surface the old "verify possible Airbnb listing" item — it's done.
+
+## NEEDS ASHLEY — two seasonal posts carry past 2026 dates — added 2026-12-05 by `rancho-site-daily`
+
+- **`/blog/yoga-retreat-near-austin/`** lists the 2026 Yoga & Mimosas dates (May 31, June 28, July 26, August 30) as upcoming, in the page, the FAQ and the FAQ schema. One FAQ answer says the events are Saturday mornings; those four dates were Sundays, and the Mother's Day post says Sunday mornings. Needed: is the series running in 2027, on which dates, and which day of the week.
+- **`/blog/mothers-day-near-austin/`** is written for 2026 and says Mother's Day was May 11, 2026 in five places. It was May 10 (May 11 was the 2025 date). Mother's Day 2027 is May 9. Refresh the post for 2027 by early April; needed first: whether the yoga event and the booking-timeline advice still apply.
+- Neither was edited on 12/5. Changing them means stating 2027 plans nobody has confirmed.
+
 
 ## NEEDS ASHLEY — Event Barn capacity reads 175 in one place and 200 everywhere else — added 2026-11-15 by `rancho-site-daily`
 
