@@ -13,3 +13,5 @@ Topic 3: Horses + Pilates: A Private Event Idea in Austin
 - Single article prepared; series topic 3 deployment_pending until production verification.
 
 - Prepublication checks passed: balanced HTML, one H1, matching fonts/CSS, BlogPosting/BreadcrumbList JSON-LD, route JSON with unique sources, sitemap XML, blog card and ordered schema positions, six-topic tracker with only topic 3 pending, inline JavaScript parsing, 11 article/image URLs HTTP 200 and all linked anchors present. Form option label confirmed. Main unchanged before commit.
+
+- Publication verified: Vercel success for d3acba7939c9bc8f3129c249aaaa11e45c3f2181; canonical URL HTTP 200 with expected title/body, publication date, canonical and valid JSON-LD. Production blog card and sitemap verified. Topic 3 marked published; three topics remain. No other article published. Wedding task unchanged.
