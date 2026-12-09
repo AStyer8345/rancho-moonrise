@@ -32,7 +32,12 @@
     {
       "number": 3,
       "topic": "Horses + Pilates: A Private Event Idea in Austin",
-      "status": "not_started"
+      "status": "deployment_pending",
+      "title": "Horses + Pilates: A Private Event Idea in Austin",
+      "url": "https://ranchomoonrise.com/blog/horses-pilates-private-event-austin/",
+      "path": "site/pages/horses-pilates-private-event-austin.html",
+      "publicationDate": "2026-12-09",
+      "preparedAt": "2026-12-09T08:06:27-06:00"
     },
     {
       "number": 4,

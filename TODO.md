@@ -1363,3 +1363,5 @@ All 17 customer-facing HTML pages + `js/main.js` swept clean of banned terms. Li
 - [x] 2026-11-25 — Publish and live-verify horse series topic 1; marked published in content/horse-blog-series.json. Next topic: Horse Photoshoot Locations in Texas.
 
 - [x] 2026-12-02 — Published and live-verified horse series topic 2, marked published in content/horse-blog-series.json. Next topic: Horses + Pilates: A Private Event Idea in Austin.
+
+- [ ] 2026-12-09 — Verify horse series topic 3 live and mark published; next topic is Best Bachelorette Ideas for Austin.

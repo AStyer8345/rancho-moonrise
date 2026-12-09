@@ -71,6 +71,8 @@ The 4 accommodation files are literally 340×340 thumbnails masquerading as cont
 
 ## Last Worked On
 
+- 2026-12-09 — Horse blog 3/6 prepared: Horses + Pilates: A Private Event Idea in Austin. Private-group planning guide with scope questions, flexible proposed event flow and guest communication, distinct from existing riding/photoshoot/bachelorette guides. Article, blog card/schema, route and sitemap only; CMS and non-blog pages untouched. Publication pending verification in content/horse-blog-series.json.
+
 - 2026-12-02 — Horse blog 2/6: published and live-verified `/blog/horse-photoshoot-locations-texas/`. Setting comparison and shoot-planning guide with verified Rancho, Richardson and Houston examples; actual ranch photo, blog card/schema, route and sitemap. Progress: `content/horse-blog-series.json`. Next topic: Horses + Pilates: A Private Event Idea in Austin. CMS and non-blog pages unchanged.
 
 - 2026-11-25 — Horse blog 1/6: published and live-verified `/blog/where-to-ride-a-horse-in-austin/`. Location/booking guide with official operator sources, current Rancho details, actual horse image, blog card/schema, route and sitemap. Progress: `content/horse-blog-series.json`. Next topic: Horse Photoshoot Locations in Texas. No other page promotion or wedding-task changes.
