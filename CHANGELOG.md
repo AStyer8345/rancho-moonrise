@@ -1,5 +1,14 @@
 # Rancho Moonrise — Changelog
 
+## 2026-12-09
+
+- **rancho-content-weekly:** strengthened `safari-tents-near-austin.html` to 3 of 4 elements (run 19).
+- New "Inside the Canvas" section with 3 real tent photos (`accom-safari-tent-cedar`, `accom-safari-tent-cowhide`, `hero-tent-sunset`), each opened before alt text was written. None was on this page before; each was used only on `accommodations.html`.
+- Named author block `Ashley · Rancho Moonrise` under the CTA. `WebPage` JSON-LD gained `author` (Person, Ashley) and `dateModified: 2026-12-09`. Sitemap `lastmod` 2026-05-10 → 2026-12-09.
+- Local detail, all already published elsewhere: dogs allowed in safari tents but not casitas or cabins (`faqs.html`); fires out by midnight, subject to any active Travis County fire ban, firewood at The Lodge (`policies.html`); the cedar plank partition read off the photos.
+- Testimonial still NEEDS ADAM. Flagged an unsourced "Google Review" quote already on the page and a check-in time mismatch (3–5 PM copy vs `16:00` schema) in `TODO.md`.
+- Worked from worktree `../rancho-moonrise-content-20261209` off `origin/main` `53575fb`.
+
 ## 2026-12-03
 
 - **rancho-biweekly-audit:** Published audit #5, `site/audits/2026-12-03-business-audit.html`. Covers 14 days since 11-19.

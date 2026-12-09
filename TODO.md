@@ -425,7 +425,11 @@ The video card **"Escape to Rancho Moonrise"** on `/videos/` points at YouTube I
 
 I've left the card in place rather than silently removing visible content, since deleting published content is your call, not mine.
 
-### NEEDS ADAM — Approve testimonial T-001 (unblocks the 4th element of every content-weekly run) — added 2026-07-22, **re-verified 2026-12-02** by `rancho-content-weekly`
+### NEEDS ADAM — Approve testimonial T-001 (unblocks the 4th element of every content-weekly run) — added 2026-07-22, **re-verified 2026-12-09** by `rancho-content-weekly`
+
+**Re-verified live 2026-12-09:** `brand/approved-testimonials.md` unchanged; T-001 still `UNAPPROVED`, event date unknown (**147 days**). This run strengthened `safari-tents-near-austin.html` to 3 of 4. Safari tents / accommodations have **no** candidate on file at all, so approving T-001 would not help this page. The fastest unlock here is Ashley pulling one or two dated guest quotes about a tent stay.
+
+**New, same page (2026-12-09):** the CTA on `/safari-tents-near-austin/` already shows a quote, "The perfect escape from the city. Woke up to donkeys at the fence line…", credited only to "Google Review, 5 Stars". It has no reviewer name, no date, and is not in `brand/approved-testimonials.md`. It predates this task and the task may not delete content, so it was left in place. Adam or Ashley: confirm it is a real review (and add it to the approved file) or remove it. Same page also says check-in is 3–5 PM while its `LodgingBusiness` schema says `checkinTime: 16:00`; `faqs.html` agrees with 3–5 PM, so the schema is the likely fix.
 
 **Re-verified live 2026-12-02:** `brand/approved-testimonials.md` unchanged; T-001 still `UNAPPROVED`, event date unknown (**140 days**). This run strengthened `corporate-retreat-near-austin.html`, the page T-001 was drafted for, and had to stop at 3 of 4. Approving T-001 and adding the event date would finish that page and `host-your-event.html` in one short pass. Also for Ashley: does WiFi reach the Event Barn, or only The Lodge? Corporate planners will ask, and only The Lodge is published.
 

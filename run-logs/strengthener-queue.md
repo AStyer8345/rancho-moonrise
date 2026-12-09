@@ -19,7 +19,7 @@ Priority: broken/placeholder assets first, then highest-impression landing pages
 | `ranch-wedding-texas.html` | **2026-11-18** | ✅ **STRENGTHENED**: 3 of 4 elements (photos, author block, local detail). Testimonial still NEEDS ADAM (weddings are the top coverage gap). |
 | `wedding-venues-near-austin.html` | **2026-11-25** | ✅ **STRENGTHENED**: 3 of 4 elements (photos, author block, local detail). Testimonial still NEEDS ADAM (weddings are the top coverage gap). |
 | `corporate-retreat-near-austin.html` | **2026-12-02** | ✅ **STRENGTHENED**: 3 of 4 elements (photos, author block, local detail). Testimonial still NEEDS ADAM (T-001 is written for this page and is still unapproved). |
-| `safari-tents-near-austin.html` | — | Pending |
+| `safari-tents-near-austin.html` | **2026-12-09** | ✅ **STRENGTHENED**: 3 of 4 elements (photos, author block, local detail). Testimonial still NEEDS ADAM (no tent/accommodation quote on file). |
 | `things-to-do-near-austin-with-kids.html` | — | Pending |
 | `weekend-getaways-near-austin.html` | — | Pending |
 
@@ -371,3 +371,28 @@ Both hard stops re-verified live still true (`find brand site -iname "*testimoni
 **Left alone deliberately (already there, outside a content pass):** "in Manor, TX" remains in the AEO block and the matching FAQ schema (the two must change together; same call as the last two runs). `reviewCount: 125` / `ratingValue: 4.9` lag the live 152 / 4.8. "The ranch has handled everything from 30-person startup retreats to 150-person company celebrations" is not in the facts file and needs Ashley. The page does not say whether WiFi reaches the Event Barn; only The Lodge is published. `wordCount` was not recalculated.
 
 **Next run:** `safari-tents-near-austin.html`. If T-001 is approved with an event date first, return to this page and `host-your-event.html`: each needs only the quote to reach 4 of 4.
+
+---
+
+### 2026-12-09 — safari-tents-near-austin.html — ✅ SHIPPED (run 19; tenth consecutive productive run)
+
+**Gates re-checked live:** GOALS.md `## Settled Decisions` still names Ashley; `rancho-content-weekly` still under Keep running. `brand/approved-testimonials.md` unchanged: T-001 `UNAPPROVED`, event date unknown, and it is corporate content anyway. Accommodations/glamping is a listed coverage gap with nothing on file. Testimonial is **NEEDS ADAM** (TODO updated, not duplicated).
+
+**Repo state:** main checkout still mid-rebase. This run used a fresh worktree (`rancho-moonrise-content-20261209`) off `origin/main` `53575fb`.
+
+**Shipped (2 files: the page plus sitemap `lastmod`):**
+- **3 real photos**, each opened before alt text was written. All three were previously only on `accommodations.html`:
+  - `accom-safari-tent-cedar` (1024×875): iron-frame bed, paper lantern from the steel frame, cedar plank partition with hooks, vanity with sink, cowhide rug.
+  - `accom-safari-tent-cowhide` (1024×1366 portrait): toilet and sink behind the cedar partition with a full-length mirror, two woven leather sling chairs. Copy does not name which tier this is; it says tents with a private bathroom have it behind the cedar wall, others share the bathhouse (consistent with the page's own FAQ).
+  - `hero-tent-sunset` (1024×1366 portrait): sunset framed by the tent door over a low tree line.
+  - Placed as a new section between "Every Stay Includes" and "Location", using the existing `.features` / `.feature-card` grid. No new CSS. Two portrait sources center-crop into 4:3; reasoned through, **not seen rendered**.
+- **Author block:** `Ashley · Rancho Moonrise` under the CTA buttons, same inline markup as prior runs. This page had no `BlogPosting`; `author` and `dateModified` went on the `WebPage` block (same call as `events.html`).
+- **Local detail:** dogs in safari tents only, not casitas or cabins (`faqs.html`, VOICE-GUIDE per Ashley 2026-11-02); fires out by midnight and subject to any active Travis County fire ban (`policies.html` now says "fire bans", not "active burn ban", so the copy follows the current wording); the cedar partition, read off the photos.
+
+**Verification:** `npm run validate:site` passes. All JSON-LD blocks parse; `WebPage.author.name = Ashley`, `dateModified = 2026-12-09` by parse. `<section>` 8/8 and `<div>` 60/60 balance. No banned filler, no emoji. `Manor` count unchanged at 3 (schema address, FAQ schema answer, footer). All 6 image variants exist.
+
+**Rejected:** `accom-safari-tent-lounge` (strong, but a third interior next to two interiors); `accom-safari-tent-bunks` and `-exterior` already used on two pages each; `cta-tent-morning` is on five pages.
+
+**Left alone deliberately:** the three 340px configuration-card thumbnails (known low-res issue in CONTEXT.md; swapping them would mean guessing which real photo shows which tier). The unsourced "Google Review, 5 Stars" donkeys quote in the CTA (not on the approved list; deleting content is a hard stop) → TODO. Check-in "3–5 PM" copy vs `checkinTime: 16:00` schema → TODO. `reviewCount: 125` / 4.9 lags live 152 / 4.8. "in Manor, TX" in the FAQ schema answer.
+
+**Next run:** `things-to-do-near-austin-with-kids.html`.
