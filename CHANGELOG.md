@@ -2758,3 +2758,5 @@ Launch-blocker sweep and conversion sharpening across the primary pages, ahead o
 - 2026-12-09 — Verified Horses + Pilates guide at canonical URL (HTTP 200) with December 9 publication date, valid BlogPosting/BreadcrumbList metadata, blog-index link and sitemap entry after successful Vercel deployment. Marked topic 3 published; three remain.
 
 - 2026-12-09 — rancho-site-daily: Horses + Pilates guide linked from `/blog/where-to-ride-a-horse-in-austin/` (one sentence mirroring the photoshoot pointer) and the Related Reading lists on `/blog/bachelorette-party-austin-texas/` and `/blog/birthday-party-venue-near-austin/` (`1971e5b`, live). Inbound pages 2 → 5. Re-Verify Gate: `/safari-tents-near-austin/` now present in search results on two queries (resolved); 40/40 routes 200; JSON-LD parses on all 40. Run-log `run-logs/2026-12-09-seo.md`.
+
+- 2026-12-09 — rancho-review-monitor RUN_083: scraped 21 Airbnb + 57 ResortPass reviews live across 9 platforms (10 new Airbnb incl. two 3★; ResortPass +4 at 4.7, direct path healed), resolved 1 stale claim (resortpass-direct-fetch), drafted 0 responses (review text unreadable). Hipcamp listing redirect on watch.

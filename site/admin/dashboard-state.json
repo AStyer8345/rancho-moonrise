@@ -1,19 +1,28 @@
 {
   "review_monitor": {
-    "last_run": "2026-09-28T14:30:00Z",
+    "last_run": "2026-12-09T15:30:00Z",
     "status": "urgent",
-    "new_reviews_pending_response": 0,
+    "new_reviews_pending_response": 10,
     "new_reviews_pending_response_detail": [
+      {
+        "platform": "airbnb",
+        "reviewer": "unknown (10 new reviews, 2026-09-28..12-09)",
+        "stars": "+7 5star, +1 4star, +2 3star",
+        "posted": "between 2026-09-28 and 2026-12-09",
+        "draft_location": null,
+        "draft_status": "NO DRAFT POSSIBLE - review text not in page payload (blocker airbnb-review-text). Two NEW 3star reviews (safari tent + bunkhouse) need host-dashboard read.",
+        "re_verified": "2026-12-09 direct fetch"
+      },
       {
         "platform": "the_knot",
         "reviewer": "Haylee L.",
         "stars": 1,
         "posted": "2026-02-26",
-        "unreplied_days": 214,
-        "unreplied_weeks": 30.6,
+        "unreplied_days": 286,
+        "unreplied_weeks": 40.9,
         "draft_location": "drafted RUN_034 2026-05-19, unposted day 132",
         "draft_status": "awaiting Adam/Ashley to paste",
-        "re_verified": "2026-09-28 - body still indexed; 4.5/8 surfaced; no owner response found"
+        "re_verified": "2026-12-09 - body still indexed; 4.5/8; no owner response found"
       },
       {
         "platform": "google",
@@ -23,7 +32,7 @@
         "unreplied_days": null,
         "draft_location": "drafted RUN_034 2026-05-19, unposted day 132",
         "draft_status": "awaiting Adam/Ashley to paste",
-        "re_verified": "2026-09-28 - done-log last review-reply resolution still 2026-04-15"
+        "re_verified": "2026-12-09 - done-log last review-reply resolution still 2026-04-15"
       },
       {
         "platform": "facebook",
@@ -35,7 +44,7 @@
         "re_verified": "2026-09-28 - 6/86% held (5th consecutive)"
       }
     ],
-    "total_reviews_tracked": 209,
+    "total_reviews_tracked": 223,
     "unreplied_by_platform": {
       "google": 1,
       "the_knot": 1,
@@ -55,15 +64,16 @@
       "agoda"
     ],
     "flags": [
-      "NO-NEW-REVIEWS-RUN_082",
-      "AIRBNB-AGGREGATES-HELD-4th-direct-fetch",
+      "AIRBNB-10-NEW-REVIEWS-RUN_083",
+      "AIRBNB-TWO-NEW-3STAR-UNREAD",
+      "AIRBNB-FOUR-3STAR-REPLY-COVERAGE-UNKNOWN",
       "AIRBNB-REVIEW-TEXT-BLOCKER-OPEN",
-      "AIRBNB-TWO-3STAR-REPLY-COVERAGE-UNKNOWN",
-      "FACEBOOK-6-86-5th-consecutive",
-      "HAYLEE-L-1-STAR-UNREPLIED-DAY-214",
-      "TWO-DRAFTS-UNPOSTED-DAY-132",
-      "GOOGLE-AUTHORITATIVE-COUNT-132-DAYS-STALE",
-      "IN-APP-BROWSER-CLOSED-FOR-UNATTENDED-RUNS"
+      "RESORTPASS-DIRECT-FETCH-HEALED-57-4.7",
+      "HIPCAMP-LISTING-REDIRECT-WATCH-1of3",
+      "HAYLEE-L-1-STAR-UNREPLIED-DAY-286",
+      "TWO-DRAFTS-UNPOSTED",
+      "GOOGLE-AUTHORITATIVE-COUNT-204-DAYS-STALE",
+      "72-DAY-RUN-GAP"
     ],
     "blockers": [
       "google-reviews-count",

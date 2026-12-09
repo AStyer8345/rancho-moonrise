@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-09-28T14:30:00Z",
-  "run_number": 82,
-  "note": "RUN_082 (2026-09-28 09:30 CT). 1-day gap since RUN_081. NO NEW REVIEWS on any platform. AIRBNB: 4th direct fetch, all three listings identical (3.67/3 with 33%/67% breakdown reconciling, 4.71/7 with 71%/29% reconciling, 4.0/1; host 15 @ 4.47). Review text still unreadable (blocker airbnb-review-text open) - unreplied null, no draft. FACEBOOK 6/86% (5th consecutive). THE KNOT 4.5/8 re-surfaced numerically (RUN_081 not_reconfirmed); Haylee L. still indexed, no owner reply, day 214. HIPCAMP both voice strings present, count 0 held. EXPEDIA 8.0 (expedia.com-restricted, h89565924). TRIPADVISOR unclaimed held; 120-acre/Lonesome Dove bleed rejected again. GOOGLE deliberately not re-queried, 130/4.9 now 132d stale. Done-log: no review-reply RESOLVED since 2026-04-15; two drafts unposted day 132. Direct-path blocker retests not due (last full retest RUN_079 2026-09-20; next ~2026-10-04).",
+  "last_updated": "2026-12-09T15:30:00Z",
+  "run_number": 83,
+  "note": "RUN_083 (2026-12-09 09:30 CT). 72-day gap since RUN_082 (no review-monitor run committed 2026-09-29..12-08; a 12-08 run fetched raw pages and stopped without writing). AIRBNB: 10 NEW REVIEWS via direct fetch - safari tent 3.67/3 -> 3.80/5 (2x5,3x3; +1 5star, +1 3star), Tiny Home 4.71/7 -> 4.82/11 (9x5,2x4; +4 5star), Bunkhouse 4.0/1 -> 4.2/5 (2x5,2x4,1x3; +2 5star,+1 4star,+1 3star). All three breakdowns reconcile arithmetically. Host 15@4.47 -> 27@4.52 (unlocated listing 4 -> 6). Review text still absent from payload (blocker airbnb-review-text open) - two NEW 3star reviews unread, unreplied null, no draft. RESORTPASS: direct fetch HEALED (403 since RUN_072 -> HTTP 200), 53@4.8 -> 57@4.7 (+4, rating -0.1). HIPCAMP: direct listing URL now 307-redirects to /d/united-states/texas/camping/all (listing possibly delisted) while search index still serves the listing title - WATCH 1 of 3, not promoted. THE KNOT 4.5/8 held, Haylee L. Feb-2026 1star still indexed, no owner response (day ~286). FACEBOOK 6/86% held. EXPEDIA 8.0 held (8.4/9.0 bleed values rejected). TRIPADVISOR/YELP/KNOT direct 403 as before. Swimply 404 again. GOOGLE deliberately not re-queried, 130/4.9 now 204d stale.",
   "note_prior_run_076": "RUN_076 (2026-09-11 09:15 CT). 1-day gap since RUN_075. Brand canary PASSED (9 owned URLs incl. hipcamp/facebook/theknot/hotels.com/yelp/expedia/site). NO NEW REVIEWS on any platform. HIPCAMP: RUN_075's ambiguous 'no 34-acre, no bar' read is resolved by a clean verbatim re-read this run \u2014 a hipcamp.com-sourced result reproduced both 'a 34-acre ranch just outside of vibrant Austin, Texas' and 'a refreshing pool, a bar, and a cozy lounge area' exactly. RUN_075's read stays correctly classified as contamination, not a resolution; violations HELD, both confirmed live again. THE KNOT: an implausible '5-star/7-review/$2,000/300+ guest' synthesis type did not resurface this run; Haylee L.'s review body re-confirmed still indexed verbatim via a theknot.com-restricted query, no owner response found. Unreplied day count 196->197 (28.1 weeks). FACEBOOK: aggregate 6/86% NOT re-surfaced a 4th consecutive run (blocker facebook-aggregate-verification already open since RUN_075; this is a continuation, not a new threshold event) \u2014 HELD, not assumed changed. TRIPADVISOR: 0/unclaimed HELD (canonical g56224-d33307272 indexed, no count/rating in its own snippet). The recurring 'Travelers' Choice award' artifact resurfaced on a 0-review unclaimed listing \u2014 3rd sighting (RUN_061, RUN_071, RUN_076) \u2014 rejected on sight per established pattern, nothing promoted. EXPEDIA: only the recurring 9.0 Hotels.com-bleed value surfaced again; 8.0/h89565924 anchor not directly reconfirmed, held on absence of a contradicting signal. GOOGLE: deliberately not re-queried (contamination discipline, RUN_070+); authoritative 130/4.9star now 115 days stale. Done-log re-read: no new review-reply RESOLVED entries since RUN_075 (root done-log last relevant entry still 2026-04-15). Two drafts (Cassie Google 5star, Haylee Knot 1star) remain UNPOSTED, day count 114->115. Status stays URGENT on the standing condition (Haylee unreplied + 2 unposted drafts), not a new one.",
   "platforms": {
     "google": {
@@ -44,46 +44,58 @@
       "run_080_note": "Deliberately not re-queried (contamination discipline). Authoritative 130/4.9 from 2026-05-19, 129 days stale."
     },
     "airbnb": {
-      "count": 11,
-      "count_scope": "sum of reviews on the 3 located Rancho Moonrise-hosted listings; host profile total is 15 (4 reviews on an unlocated listing)",
+      "count": 21,
+      "count_scope": "sum of reviews on the 3 located Rancho Moonrise-hosted listings; host profile total is 27 (6 reviews on an unlocated listing)",
       "rating": null,
-      "rating_note": "no single platform rating - per-listing values below; host-level average 4.47 as displayed",
-      "host_total_reviews": 15,
-      "host_average_rating": 4.47,
+      "rating_note": "no single platform rating - per-listing values below; host-level average 4.52 as displayed",
+      "host_total_reviews": 27,
+      "host_average_rating": 4.52,
       "host": "Rancho Moonrise (co-host Ashley), 2 years hosting, 100% response rate, responds within an hour",
       "listings": [
         {
           "id": "1284193976615696223",
           "title": "Glamping Tent with Private Bathroom on a Ranch",
-          "rating": 3.67,
-          "count": 3,
-          "breakdown": "33% 5star, 67% 3star (1x5star + 2x3star; arithmetic checks to 3.67)",
-          "categories": "cleanliness 4.7, accuracy 4.3, check-in 5.0, communication 4.7, location 3.7, value 3.3",
-          "title_prior": "Glamping Safari Tent 25 mins from downtown Austin"
+          "rating": 3.8,
+          "count": 5,
+          "breakdown": "2x5star, 3x3star (40%/60%); reconciles to 3.80",
+          "categories": "accuracy 4.4, check-in 4.2, cleanliness 4.4, communication 4.4, location 3.6, value 3.6",
+          "title_prior": "Glamping Safari Tent 25 mins from downtown Austin",
+          "rating_prior": 3.67,
+          "count_prior": 3,
+          "breakdown_prior": "33% 5star, 67% 3star (1x5star + 2x3star; arithmetic checks to 3.67)",
+          "delta_since_2026_09_28": "+1 5star, +1 3star"
         },
         {
           "id": "1277623094650338119",
           "title": "Tiny Home Cabin",
-          "rating": 4.71,
-          "count": 7,
-          "breakdown": "71% 5star, 29% 4star (5x5star + 2x4star; arithmetic checks to 4.71)",
-          "categories": "cleanliness 4.6, accuracy 4.7, check-in 5.0, communication 4.9, location 4.9, value 4.6"
+          "rating": 4.82,
+          "count": 11,
+          "breakdown": "9x5star, 2x4star (82%/18%); reconciles to 4.82",
+          "categories": "accuracy 4.8, check-in 5.0, cleanliness 4.7, communication 4.9, location 4.9, value 4.7",
+          "rating_prior": 4.71,
+          "count_prior": 7,
+          "breakdown_prior": "71% 5star, 29% 4star (5x5star + 2x4star; arithmetic checks to 4.71)",
+          "delta_since_2026_09_28": "+4 5star"
         },
         {
           "id": "1284213223278884167",
           "title": "Bunkhouse Safari Tent",
-          "rating": 4.0,
-          "count": 1,
-          "breakdown": "1 review; page says average rating appears after 3 reviews",
-          "categories": null
+          "rating": 4.2,
+          "count": 5,
+          "breakdown": "2x5star, 2x4star, 1x3star (40/40/20%); reconciles to 4.2",
+          "categories": "accuracy 4.6, check-in 4.8, cleanliness 4.8, communication 4.8, location 4.4, value 3.8",
+          "rating_prior": 4.0,
+          "count_prior": 1,
+          "breakdown_prior": "1 review; page says average rating appears after 3 reviews",
+          "delta_since_2026_09_28": "+2 5star, +1 4star, +1 3star"
         }
       ],
       "unreplied": null,
-      "unreplied_note": "UNKNOWN, not zero. WebFetch returns aggregates only - no review text, reviewer names, dates or host responses. Reply coverage on 11 Airbnb reviews (including two 3star) has never been checked.",
+      "unreplied_note": "UNKNOWN, not zero. Direct fetch returns aggregates only. Reply coverage on 21 Airbnb reviews (including four 3star - two of them new since 2026-09-28) has never been checked.",
       "stale": false,
       "stale_since": null,
-      "last_scrape": "2026-09-28T14:30:00Z",
-      "last_scrape_method": "WebFetch direct read of each live listing page (4th consecutive run, 2026-09-28, all values identical to 2026-09-20)",
+      "last_scrape": "2026-12-09T15:30:00Z",
+      "last_scrape_method": "curl direct fetch of each live listing page, schema.org aggregateRating + star-distribution accessibilityLabels (RUN_083)",
       "blocker": false,
       "blocker_id_resolved": "airbnb-listing-existence",
       "blocker_resolved": "2026-09-20",
@@ -91,9 +103,10 @@
       "review_text_watch": "airbnb-review-text - WATCH 2 of 3 (RUN_079, RUN_080 both aggregate-only). JS-rendering browser attempt RUN_080 timed out.",
       "flag": null,
       "search_snippet_divergence": "unrestricted query 3.67/3; airbnb.com-restricted query 5.0/3 - the restricted snippet was WRONG. Direct fetch is the authority.",
-      "unlocated_reviews": 4,
-      "last_verified": "2026-09-28",
-      "review_text_blocker": "airbnb-review-text opened 2026-09-27 (RUN_081)"
+      "unlocated_reviews": 6,
+      "last_verified": "2026-12-09",
+      "review_text_blocker": "airbnb-review-text opened 2026-09-27 (RUN_081)",
+      "count_prior": 11
     },
     "hipcamp": {
       "count": 0,
@@ -128,7 +141,10 @@
       "run_076_note": "CLEAN VERBATIM RE-READ resolves RUN_075's ambiguity. A hipcamp.com-sourced result reproduced both strings exactly: 'Rancho Moonrise is a 34-acre ranch just outside of vibrant Austin, Texas' and 'a refreshing pool, a bar, and a cozy lounge area'. RUN_075's 'no 34-acre, no bar' read stays classified as contamination (echoed Rancho's own site copy), not a resolution \u2014 same discipline that vindicated RUN_070's extraction-failure read on RUN_071. Both violations HELD, freshly confirmed. Count 0 HELD, no review signal either way. Direct fetch not attempted (blocker; no contradicting signal).",
       "run_077_note": "RE-CONFIRMED verbatim again on a hipcamp.com-sourced result: 'a 34-acre ranch just outside of vibrant Austin, Texas' and 'an inviting pool, a bar, and a cozy lounge area'. Both violations HELD. New descriptive detail surfaced for the first time this run \u2014 '22 sites offering tents and lodging' \u2014 logged only, not a voice violation, not independently cross-checked against VOICE-GUIDE.md. Count 0 still held, no count signal.",
       "run_078_note": "RE-CONFIRMED on a hipcamp.com-sourced result: 'Rancho Moonrise is a 34-acre ranch located just outside of Austin, Texas' and 'amenities... including a pool, bar, and lounge area'. Both violations HELD. Count 0 still held, no count signal.",
-      "run_079_note": "RE-CONFIRMED verbatim on a hipcamp.com-restricted query: 'Rancho Moonrise is a 34-acre ranch just outside of vibrant Austin, Texas' and 'a refreshing pool, a bar, and a cozy lounge area'. Both violations HELD. Count 0 held, no count signal. Direct fetch retried once (first attempt in many runs): resolved to a Texas campground list page, no Rancho content - blocker unchanged."
+      "run_079_note": "RE-CONFIRMED verbatim on a hipcamp.com-restricted query: 'Rancho Moonrise is a 34-acre ranch just outside of vibrant Austin, Texas' and 'a refreshing pool, a bar, and a cozy lounge area'. Both violations HELD. Count 0 held, no count signal. Direct fetch retried once (first attempt in many runs): resolved to a Texas campground list page, no Rancho content - blocker unchanged.",
+      "listing_redirect_observed": "2026-12-09 - direct URL 307 -> /en-US/d/united-states/texas/camping/all; search index still serves 'Rancho Moonrise - Hipcamp in Manor, Texas'",
+      "delisting_watch": "1 of 3",
+      "search_bleed_rejected": "RUN_083 snippet '98% from 86 reviews' is a regional roundup aggregate, not Rancho's - rejected"
     },
     "expedia": {
       "count": null,
@@ -342,17 +358,17 @@
     },
     "resortpass": {
       "status": "listing_active",
-      "count": 53,
-      "count_prior": 45,
-      "rating": 4.8,
-      "rating_prior": 4.9,
-      "prior_state_date": "2026-07-15",
+      "count": 57,
+      "count_prior": 53,
+      "rating": 4.7,
+      "rating_prior": 4.8,
+      "prior_state_date": "2026-08-21",
       "prior_state_source": "rancho-competitive-weekly live read, logged run-logs/2026-08-17-competitive.md",
       "in_scope": false,
       "in_scope_recommended": true,
       "listing_url": "https://www.resortpass.com/hotels/rancho-moonrise",
-      "last_scrape_method": "RUN_072: HTTP 403 on BOTH WebFetch and desktop-UA curl. Body is a Cloudflare 'Attention Required!' captcha challenge page (4,549 bytes). PATH NO LONGER WORKING.",
-      "direct_fetch_works": false,
+      "last_scrape_method": "RUN_083: desktop-UA curl HTTP 200 (590 KB), schema.org reviewCount 57 / ratingValue 4.7. 403 Cloudflare path from RUN_072 has HEALED.",
+      "direct_fetch_works": true,
       "products": [
         {
           "name": "Half-Day Pass",
@@ -377,7 +393,7 @@
       "products_reconfirmed": "2026-08-21",
       "rating_reconfirmed": "2026-08-21",
       "independent_reads_at_current_value": 4,
-      "last_scrape": "2026-08-21T11:30:00Z",
+      "last_scrape": "2026-12-09T15:30:00Z",
       "direct_fetch_works_prior": true,
       "direct_fetch_works_changed": "2026-08-30",
       "access_failure_count": 1,
@@ -452,5 +468,6 @@
   "note_prior_run_078": "RUN_078 (2026-09-18 09:30 CT). 6-day gap since RUN_077 (2026-09-12). Brand canary PASSED (9 owned URLs: theknot/hipcamp/facebook/do512/hotels.com/yelp/romanticspotsaustin/site/travelocity). NO NEW REVIEWS confirmed on any platform. FACEBOOK: 6/86% aggregate RE-SURFACED this run after 5 consecutive verification gaps (RUN_073-077) - facebook-aggregate-verification gap streak broken, held unchanged at 6/86%. Review body still unobtainable (facebook-review-text, separate open blocker). HIPCAMP: both voice violations re-confirmed verbatim on a hipcamp.com-sourced result. Count 0 still held. THE KNOT: Haylee L. review re-confirmed still indexed verbatim, no owner response found, day 198->204. A previously-unlogged positive excerpt surfaced (consistent with existing profile, not a new review). TRIPADVISOR: 0/unclaimed HELD, clean read (no cross-property bleed or Travelers' Choice artifact this run). EXPEDIA: only the recurring 9.0 Hotels.com-bleed value surfaced (with a new divergent count of 14, not promoted); 8.0/h89565924 anchor NOT directly reconfirmed this run, held on absence of contradiction. GOOGLE: deliberately not re-queried (contamination discipline, RUN_070+), authoritative 130/4.9star now 122 days stale. Done-log re-read: no new review-reply RESOLVED entries since 2026-04-15. Two drafts (Cassie Google 5star, Haylee Knot 1star) remain UNPOSTED, day count 116->122.",
   "note_prior_run_079": "RUN_079 (2026-09-20 13:30 CT). 2-day gap since RUN_078. Brand canary PASSED (airbnb/facebook/tripadvisor/yelp/romanticspotsaustin/wellcityguide/site/wheree all returned for the brand query). HEADLINE: AIRBNB IS A REAL, UNMONITORED REVIEW SURFACE. The April-era '403 on every attempt' claim (72 consecutive no-attempt runs) is DEAD: a direct WebFetch of the live listing pages now succeeds. Three Rancho Moonrise-hosted listings (host 'Rancho Moonrise', co-host Ashley, 2 yrs hosting, 100% response rate, host total 15 reviews @ 4.47): safari tent /rooms/1284193976615696223 = 3.67star / 3 reviews (1x5star, 2x3star); Tiny Home Cabin /rooms/1277623094650338119 = 4.71star / 7 (5x5star, 2x4star); Bunkhouse Safari Tent /rooms/1284213223278884167 = 4.0 / 1 (linked as 'Airbnb - Family Safari Tent' from site/improvement-plan.html:2207 all along). 11 reviews located; 4 of the host's 15 are on an unlocated listing. Review TEXT and host replies are NOT extractable by WebFetch, so reply coverage is unknown and NO DRAFT is written (would be fabrication). Two 3star reviews on the safari-tent listing are the notable exposure. NOTE the search snippet was unreliable on this very fact: an unrestricted query said 3.67/3, an airbnb.com-restricted query said 5.0/3; the direct fetch settled it. FACEBOOK: 6/86% re-confirmed a 2nd consecutive run (RUN_078 broke the gap; this holds it). HIPCAMP: both voice violations re-confirmed verbatim on a hipcamp.com-restricted query. Count 0 held. THE KNOT: Haylee L. body re-confirmed still indexed, no owner response found, unreplied day 206. TRIPADVISOR: 0/unclaimed held (cross-property '120 acre... Lonesome Dove' description bled in, rejected). EXPEDIA: 8.0 re-confirmed on an expedia.com-restricted query. GOOGLE: deliberately not re-queried (contamination discipline), authoritative 130/4.9star now 124 days stale. DIRECT-FETCH RETEST (first attempt in many runs on each): The Knot 403, TripAdvisor 403, Hipcamp wrong-page, Expedia 429, Hotels.com 60s timeout - ALL still blocked exactly as documented; Airbnb is the only path that reopened. Two drafts (Cassie Google 5star, Haylee Knot 1star) remain UNPOSTED, day 124.",
   "note_prior_run_080": "RUN_080 (run started 2026-09-23 13:27 CT, scrape completed 2026-09-25 ~21:00 CT; two Claude-Browser timeouts consumed the gap). 5-day gap since RUN_079. Brand canary PASSED. NO NEW REVIEWS on any monitored platform. AIRBNB (direct fetch, 2nd consecutive): all three listings identical to RUN_079 - 3.67/3, 4.71/7, 4.0/1, host 15 @ 4.47. Safari-tent listing TITLE changed to 'Glamping Tent with Private Bathroom on a Ranch'. Review text still absent -> airbnb-review-text WATCH 2 of 3; unreplied stays null; no draft. In-app browser (JS-rendering) attempted for the Airbnb review modal: preview_start + navigate both timed out, not retried. FACEBOOK 6/86% 3rd consecutive (facebook.com-restricted). THE KNOT 4.5/8, Haylee L. still indexed, no owner reply, day 211. HIPCAMP voice strings re-confirmed, count 0 held. EXPEDIA 8.0 (expedia.com-restricted). TRIPADVISOR 0/unclaimed held, bleed rejected. HOTELS.COM 9.0/14 surfaced a 2nd time (RUN_078 first), now attributed to Hotels.com in prose - recorded as observation, not promoted. NEW SURFACE: Swimply 'Rancho Moonrise Pool' /pooldetails/54117 indexed, direct fetch HTTP 404 (possibly delisted) - in_scope false, no review data. GOOGLE deliberately not re-queried; authoritative 130/4.9 now 129 days stale.",
-  "note_prior_run_081": "RUN_081 (started 2026-09-26 07:06 CT; the in-app browser hung until timeout and pushed the scrape to 2026-09-27 ~11:00 CT). 1-day gap since RUN_080. NO NEW REVIEWS on any monitored platform. AIRBNB (direct WebFetch, 3rd consecutive): identical - 3.67/3, 4.71/7, 4.0/1, host 15 @ 4.47. Review text still unreadable -> airbnb-review-text PROMOTED WATCH->BLOCKER (3 of 3). New paths tried and closed: api/v2/reviews (HTTP 404 route_not_found); raw HTML (no review JSON; reviews query is lazy-loaded); in-app browser (hung again, closed for unattended runs). FACEBOOK 6/86% (4th consecutive). THE KNOT: Haylee L. still indexed, no owner reply, day 213; 4.5/8 not numerically reconfirmed this run (held). HIPCAMP voice strings present ('34-acre ranch just outside of Austin', 'a refreshing pool, a bar, and a cozy lounge area'), count 0 held. EXPEDIA 8.0 (expedia.com-restricted). TRIPADVISOR unclaimed held; '120 acre / 15 minutes from downtown / Lonesome Dove' bleed rejected again. GOOGLE deliberately not re-queried; 130/4.9 now 131 days stale."
+  "note_prior_run_081": "RUN_081 (started 2026-09-26 07:06 CT; the in-app browser hung until timeout and pushed the scrape to 2026-09-27 ~11:00 CT). 1-day gap since RUN_080. NO NEW REVIEWS on any monitored platform. AIRBNB (direct WebFetch, 3rd consecutive): identical - 3.67/3, 4.71/7, 4.0/1, host 15 @ 4.47. Review text still unreadable -> airbnb-review-text PROMOTED WATCH->BLOCKER (3 of 3). New paths tried and closed: api/v2/reviews (HTTP 404 route_not_found); raw HTML (no review JSON; reviews query is lazy-loaded); in-app browser (hung again, closed for unattended runs). FACEBOOK 6/86% (4th consecutive). THE KNOT: Haylee L. still indexed, no owner reply, day 213; 4.5/8 not numerically reconfirmed this run (held). HIPCAMP voice strings present ('34-acre ranch just outside of Austin', 'a refreshing pool, a bar, and a cozy lounge area'), count 0 held. EXPEDIA 8.0 (expedia.com-restricted). TRIPADVISOR unclaimed held; '120 acre / 15 minutes from downtown / Lonesome Dove' bleed rejected again. GOOGLE deliberately not re-queried; 130/4.9 now 131 days stale.",
+  "note_prior_run_082": "RUN_082 (2026-09-28 09:30 CT). 1-day gap since RUN_081. NO NEW REVIEWS on any platform. AIRBNB: 4th direct fetch, all three listings identical (3.67/3 with 33%/67% breakdown reconciling, 4.71/7 with 71%/29% reconciling, 4.0/1; host 15 @ 4.47). Review text still unreadable (blocker airbnb-review-text open) - unreplied null, no draft. FACEBOOK 6/86% (5th consecutive). THE KNOT 4.5/8 re-surfaced numerically (RUN_081 not_reconfirmed); Haylee L. still indexed, no owner reply, day 214. HIPCAMP both voice strings present, count 0 held. EXPEDIA 8.0 (expedia.com-restricted, h89565924). TRIPADVISOR unclaimed held; 120-acre/Lonesome Dove bleed rejected again. GOOGLE deliberately not re-queried, 130/4.9 now 132d stale. Done-log: no review-reply RESOLVED since 2026-04-15; two drafts unposted day 132. Direct-path blocker retests not due (last full retest RUN_079 2026-09-20; next ~2026-10-04)."
 }

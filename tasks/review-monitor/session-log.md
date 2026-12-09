@@ -2869,3 +2869,50 @@ No review-reply RESOLVED entries since 2026-04-15. Two drafts (Cassie Google 5�
 None found this run.
 
 Run-log: `run-logs/2026-09-28-review-monitor.md`. Raw: WebFetch/WebSearch only, nothing cached (aggregate-only payloads).
+
+---
+
+## RUN_083 — 2026-12-09 09:30 CT
+
+**72-day gap since RUN_082.** No run committed between 2026-09-29 and 2026-12-08; the 12-08 firing fetched raw pages and stopped without writing. Worked from worktree `../rancho-moonrise-review-20261209` off `origin/main`. Status **URGENT**.
+
+**Headline: Airbnb has 10 new reviews, including two new 3★.** Safari tent 3.67/3 → 3.80/5 (+1 5★, +1 3★); Tiny Home 4.71/7 → 4.82/11 (+4 5★); Bunkhouse 4.0/1 → 4.2/5 (+2 5★, +1 4★, +1 3★). Host 15@4.47 → 27@4.52. All breakdowns reconcile. Review text is still not in the payload, so unreplied stays `null` and no draft was written. Four 3★ Airbnb reviews now have unknown reply coverage.
+
+**ResortPass direct path HEALED** (403 since RUN_072 → 200): 53@4.8 → 57@4.7.
+
+**Hipcamp:** the listing URL 307s to the Texas camping index while search still indexes it. Watch 1 of 3, not promoted. The "98% / 86 reviews" snippet is a regional roundup aggregate and was rejected.
+
+**Google:** fresh Maps fetch returned a shell with no entity data, so the blocker stays open. The 2026-12-03 business audit reports 152@4.8 with a 2★ and two 1★ unanswered. That is cross-task and unverified here, so it was not written to the aggregate. The 130@4.9 figure is 204 days old and almost certainly superseded.
+
+### Done-log check
+No review-reply RESOLVED entries since 2026-04-15. Two drafts (Cassie Google 5★, Haylee Knot 1★) unposted, day 204.
+
+### Re-Verify Gate log
+
+```
+[2026-12-09 09:30] re-verify airbnb-aggregates                — changed    — live=3.80/5, 4.82/11, 4.2/5, host 27@4.52 prior=3.67/3, 4.71/7, 4.0/1, host 15@4.47
+[2026-12-09 09:30] re-verify airbnb-review-reply-coverage     — not_verifiable (blocker open) — live=aggregates only, 4x 3star unread prior=not_verifiable
+[2026-12-09 09:30] re-verify resortpass-aggregate             — changed    — live=57@4.7 (direct 200) prior=53@4.8 (direct 403)
+[2026-12-09 09:30] re-verify resortpass-direct-fetch          — resolved   — live=HTTP 200 prior=403 Cloudflare since RUN_072
+[2026-12-09 09:30] re-verify facebook-aggregate               — still_true — live=6/86% prior=6/86%
+[2026-12-09 09:30] re-verify hipcamp-listing                  — new_watch  — live=307 -> texas/camping/all (1 of 3) prior=listing live, count 0
+[2026-12-09 09:30] re-verify theknot-haylee                   — still_true — live=indexed, no owner reply, day 286 prior=day 214
+[2026-12-09 09:30] re-verify theknot-count-rating             — still_true — live=4.5/8 prior=4.5/8
+[2026-12-09 09:30] re-verify tripadvisor-status               — not_reconfirmed — live=direct 403, not searched prior=unclaimed (held)
+[2026-12-09 09:30] re-verify expedia-rating                   — still_true — live=8.0 (8.4/9.0 bleed rejected) prior=8.0
+[2026-12-09 09:30] re-verify google-reviews-count             — not_verifiable — live=Maps shell, no data; audit 12-03 cross-ref 152@4.8 prior=130@4.9 (2026-05-19)
+[2026-12-09 09:30] re-verify two-drafts-unposted              — still_true — live=day 204 prior=day 132
+```
+
+**Tally:** 4 still_true · 2 changed · 1 resolved (ResortPass path) · 1 new watch · 2 not_verifiable · 1 not_reconfirmed. No drafts written.
+
+### FLAG_FOR_ADAM
+1. **Airbnb: 10 new reviews since Sept 28, two of them 3★ (one per safari tent). Four 3★ Airbnb reviews total, reply coverage unknown.** It takes about a minute in the host dashboard.
+2. **Google: the 12-03 audit read 152@4.8 with a 2★ (Samantha James) and two 1★ unanswered.** This task can't read GBP. If that is accurate, it outranks everything else on this list.
+3. Haylee L. 1★ on The Knot unreplied, day 286.
+4. Two drafts unposted, day 204.
+5. Hipcamp listing URL redirects to an index page. Is the listing delisted? The homepage still links to it.
+6. Review-monitor went 72 days without a committed run. Check the scheduler if this recurs.
+
+### Ownership violation check
+`rancho-biweekly-audit` (12-03) wrote Google review counts and unreplied claims into CONTEXT.md. It is an audit with its own live read rather than a stale carry, so it is logged here as a cross-task source and not treated as a violation.

@@ -1,0 +1,17 @@
+{
+  "run": 83,
+  "fetched": "2026-12-09T15:15:00Z",
+  "method": "curl desktop UA; HTML bodies not committed (~3 MB, no review text in them)",
+  "airbnb": {
+    "1284193976615696223": {"http": 200, "aggregateRating": {"ratingValue": 3.8, "ratingCount": 5}, "stars": {"5": "40%", "4": "0%", "3": "60%", "2": "0%", "1": "0%"}},
+    "1277623094650338119": {"http": 200, "aggregateRating": {"ratingValue": 4.82, "ratingCount": 11}, "stars": {"5": "82%", "4": "18%", "3": "0%", "2": "0%", "1": "0%"}},
+    "1284213223278884167": {"http": 200, "aggregateRating": {"ratingValue": 4.2, "ratingCount": 5}, "stars": {"5": "40%", "4": "40%", "3": "20%", "2": "0%", "1": "0%"}},
+    "host": {"ratingCount": 27, "ratingAverage": 4.52},
+    "review_text_in_payload": false
+  },
+  "resortpass": {"http": 200, "reviewCount": 57, "ratingValue": 4.7},
+  "hipcamp": {"http": "307 -> /en-US/d/united-states/texas/camping/all", "rancho_mentions_in_body": 0},
+  "google_maps_cid": {"http": 200, "entity_data": false},
+  "apple_maps": {"http": 200, "aggregates": false},
+  "yelp": {"http": 403}, "theknot": {"http": 403}, "tripadvisor": {"http": 403}, "swimply": {"http": 404}
+}
