@@ -2776,3 +2776,5 @@ Launch-blocker sweep and conversion sharpening across the primary pages, ahead o
 - 2026-12-10 — Ashley: changed the retreat lodging section heading to “Meet us at the ranch.”, retaining the two-line layout and italic second line.
 
 - 2026-12-10 — Ashley: Sunday retreat schedule now lists “Morning yoga class”; removed horseback riding from the Sunday activities.
+
+- 2026-12-10 — Ashley: added Cowgirl Chic dress code to the Saturday evening retreat description.

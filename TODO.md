@@ -1,5 +1,7 @@
 # Rancho Moonrise — TODO
 
+- [x] 2026-12-10 — Add Cowgirl Chic dress code to the retreat Saturday evening description.
+
 - [x] 2026-12-10 — Update Sunday retreat schedule to Morning yoga class and remove horseback riding.
 
 - [x] 2026-12-10 — Change live retreat lodging heading to “Meet us at the ranch.”

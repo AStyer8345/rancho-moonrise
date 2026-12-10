@@ -73,6 +73,8 @@ The 4 accommodation files are literally 340×340 thumbnails masquerading as cont
 
 ## Last Worked On
 
+- 2026-12-10 — Ashley added “The dress code is Cowgirl Chic.” to the retreat Saturday evening paragraph.
+
 - 2026-12-10 — Ashley changed the retreat Sunday schedule to “Morning yoga class” and removed horseback riding from that schedule.
 
 - 2026-12-10 — Ashley changed the live retreat lodging heading from “Make yourself at ranch.” to “Meet us at the ranch.”
