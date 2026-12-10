@@ -73,6 +73,8 @@ The 4 accommodation files are literally 340×340 thumbnails masquerading as cont
 
 ## Last Worked On
 
+- 2026-12-10 — Published `/new-year-retreat/` (New Year, New Rituals — Rancho Moonrise × Makie Moves, Jan 23–24, 2027), folded in from Ashley's standalone `new-year-new-rituals.vercel.app`. Restyled to site fonts/tokens, inline base64 images (1.4 MB) moved to `site/images/new-year-retreat/` (~420 KB WebP), Event JSON-LD, sitemap + route. "New Year Retreat" added to desktop + mobile nav on all 41 public pages. Fixed pre-existing desktop nav overflow at 960–1599px in `styles.css`.
+
 - 2026-12-09 — Horse blog 3/6: published and live-verified `/blog/horses-pilates-private-event-austin/`. Private-group planning guide with scope questions, proposed event flow and guest communication; distinguishes public tickets from private bookings and confirms extras separately. Blog-only changes plus route/sitemap/metadata; CMS intact. Progress: `content/horse-blog-series.json`. Next topic: Best Bachelorette Ideas for Austin.
 
 - 2026-12-02 — Horse blog 2/6: published and live-verified `/blog/horse-photoshoot-locations-texas/`. Setting comparison and shoot-planning guide with verified Rancho, Richardson and Houston examples; actual ranch photo, blog card/schema, route and sitemap. Progress: `content/horse-blog-series.json`. Next topic: Horses + Pilates: A Private Event Idea in Austin. CMS and non-blog pages unchanged.

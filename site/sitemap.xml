@@ -237,6 +237,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://ranchomoonrise.com/new-year-retreat/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url><loc>https://ranchomoonrise.com/blog/outdoor-wedding-near-austin-rain-plan/</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url>
     <loc>https://ranchomoonrise.com/blog/where-to-ride-a-horse-in-austin/</loc>

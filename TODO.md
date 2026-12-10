@@ -128,6 +128,12 @@ Found 2026-09-09 by `rancho-site-daily`; landed the same day by `rancho-review-m
 - Small typo in the admin, `/faqs/` rates answer: "737-291-1260.A $75" is missing a space after the period. Left as saved.
 - After any admin copy edit, run `python3 scripts/sync-cms-copy.py` (report) or `--write` (apply) so crawlers see the same text as visitors. Site-daily runs it each day.
 
+## NEEDS ASHLEY — New Year Retreat follow-ups — added 2026-12-10
+
+- [ ] Both pass buttons go to the same Square checkout (her page says "Select your pass on the checkout page"). Confirm that's intended, or send separate links for Day vs Overnight.
+- [ ] Point her standalone `new-year-new-rituals.vercel.app` at `https://ranchomoonrise.com/new-year-retreat/` (redirect), so there's one canonical page.
+- [ ] After Jan 24, 2027: pull the "New Year Retreat" nav link and redirect `/new-year-retreat/` to `/events/`.
+
 ## 🔥 NEEDS ADAM / OWNER — main checkout is stuck mid-rebase; 8 commits unpushed — added 2026-09-20 by `rancho-site-daily`
 
 - [ ] `/Users/adamstyer/Documents/rancho-moonrise` is a **detached HEAD in an interrupted `git rebase`** (last touched 2026-09-18 10:38; nothing running). `main` ref = `ab1b210`: **8 unpushed commits** (7 notebooklm-sync + `rancho-review-monitor` RUN_078 `ab1b210`) and 10+ behind `origin/main`. **Update 2026-09-21:** RUN_078's content already landed on `origin/main` as `1ffb25a`; only the 7 notebooklm-sync commits are truly stranded. notebooklm-sync flagged it 9/18 and correctly refused to touch it; site-daily did the same and worked from a worktree off `origin/main` instead. Fix = someone finishes (`git rebase --continue`) or aborts it and pushes; nothing is at risk of loss (`main` ref + reflog hold all 8). ~~Review-monitor's RUN_078 commit isn't on `origin/main`~~ — resolved 2026-09-21 (landed as `1ffb25a`).

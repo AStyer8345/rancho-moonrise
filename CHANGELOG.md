@@ -1,5 +1,13 @@
 # Rancho Moonrise — Changelog
 
+## 2026-12-10
+
+- **New Year Retreat page:** added `site/pages/new-year-retreat.html`, live at `/new-year-retreat/` (rewrite in `vercel.json`, sitemap entry). Source: Ashley's standalone page `new-year-new-rituals.vercel.app`. Copy, prices ($129 day / $299 overnight), Square checkout and Cloudbeds (1/23–1/24) links kept exactly as hers.
+- Cleanup: dropped her standalone header/footer for the site nav and footer; headings in Lora, body/eyebrows in Overpass; rust/ochre/paper mapped to site clay/amber/cream (her wine and olive accents kept); removed the fixed paper-grain overlay that sat above the nav; every style scoped under `.nyr`; mobile sticky CTA "Save Your Spot — Jan 23–24"; Event + BreadcrumbList JSON-LD.
+- 11 inline base64 images (1.4 MB of HTML) extracted to `site/images/new-year-retreat/` as WebP (~420 KB total, responsive hero and casita).
+- "New Year Retreat" link added to the desktop and mobile menus on 41 public pages (between Horses and Contact; after Horses on the 3 older blog templates). Admin and mockup pages untouched.
+- `styles.css`: fixed a pre-existing desktop nav overflow. Links wrapped or ran off-screen from 960px to ~1600px. Added `nowrap` plus tightened spacing tiers at 960–1279 and 1280–1599. Verified no overflow or wrap on 5 templates at 13 widths. Bumped `styles.css?v=` to 23 on every page so the immutable CSS cache refreshes.
+
 ## 2026-12-09
 
 - **rancho-content-weekly:** strengthened `safari-tents-near-austin.html` to 3 of 4 elements (run 19).

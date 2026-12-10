@@ -332,6 +332,10 @@
     {
       "source": "/horses/",
       "destination": "/pages/horses.html"
+    },
+    {
+      "source": "/new-year-retreat/",
+      "destination": "/pages/new-year-retreat.html"
     }
   ],
   "headers": [

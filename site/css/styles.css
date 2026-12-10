@@ -3476,3 +3476,26 @@ p { margin-bottom: 1em; }
     .wedding-scroll-story__stage { position: relative; }
     .wedding-scroll-story { height: auto; min-height: 0; }
 }
+
+/* ---------- Nav fit at laptop/tablet-landscape widths (960–1279px) ----------
+   The full link row (incl. New Year Retreat) overflowed the viewport below
+   ~1280px. Tighten spacing here instead of dropping links; hide the social
+   icons in the bar (they stay in the footer and mobile menu). */
+@media (min-width: 960px) {
+    .nav__links li a, .nav__pre-link { white-space: nowrap; }
+}
+@media (min-width: 960px) and (max-width: 1279px) {
+    .nav__inner { padding: 0 14px; gap: 10px; }
+    .nav__links { gap: 10px; }
+    .nav__links li a,
+    .nav__pre-link { letter-spacing: 0.8px; font-size: 0.64rem; }
+    .nav__links .btn { padding: 9px 11px; }
+    .nav__links .nav__social-group { display: none; }
+}
+@media (min-width: 1280px) and (max-width: 1599px) {
+    .nav__inner { padding: 0 32px; gap: 18px; }
+    .nav__links { gap: 18px; }
+    .nav__links li a,
+    .nav__pre-link { letter-spacing: 1.6px; }
+    .nav__links .btn { padding: 10px 14px; }
+}
