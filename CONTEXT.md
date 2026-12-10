@@ -73,6 +73,8 @@ The 4 accommodation files are literally 340×340 thumbnails masquerading as cont
 
 ## Last Worked On
 
+- 2026-12-10 — Ashley requested live retreat updates: removed only the horseshoe's “Come as you are” caption, changed the photo note to “create space to come back to yourself.”, and linked all five ticket CTAs (including mobile sticky CTA) and both Event offers directly to her Square checkout. Page commit: `cf0c3c5`.
+
 - 2026-12-10 — Published `/new-year-retreat/` (New Year, New Rituals — Rancho Moonrise × Makie Moves, Jan 23–24, 2027), folded in from Ashley's standalone `new-year-new-rituals.vercel.app`. Restyled to site fonts/tokens, inline base64 images (1.4 MB) moved to `site/images/new-year-retreat/` (~420 KB WebP), Event JSON-LD, sitemap + route. "New Year Retreat" added to desktop + mobile nav on all 41 public pages. Fixed pre-existing desktop nav overflow at 960–1599px in `styles.css`.
 
 - 2026-12-09 — Horse blog 3/6: published and live-verified `/blog/horses-pilates-private-event-austin/`. Private-group planning guide with scope questions, proposed event flow and guest communication; distinguishes public tickets from private bookings and confirms extras separately. Blog-only changes plus route/sitemap/metadata; CMS intact. Progress: `content/horse-blog-series.json`. Next topic: Best Bachelorette Ideas for Austin.

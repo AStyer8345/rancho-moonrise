@@ -1,5 +1,7 @@
 # Rancho Moonrise — TODO
 
+- [x] 2026-12-10 — Apply Ashley's live retreat captions: remove text beneath the horseshoe and set photo note to “create space to come back to yourself.”
+
 - [x] 2026-11-24 — Wedding blog 1/6: publish outdoor wedding rain-plan and guest-comfort guide to blog only, including metadata, blog discovery and sitemap.
 
 - [x] 2026-11-23 — Add an admin-editable photo strip after the Horses inquiry section.
@@ -130,7 +132,7 @@ Found 2026-09-09 by `rancho-site-daily`; landed the same day by `rancho-review-m
 
 ## NEEDS ASHLEY — New Year Retreat follow-ups — added 2026-12-10
 
-- [ ] Both pass buttons go to the same Square checkout (her page says "Select your pass on the checkout page"). Confirm that's intended, or send separate links for Day vs Overnight.
+- [x] 2026-12-10 — Ashley explicitly confirmed the same Square checkout for all retreat ticket links and buttons; all five CTAs and both Event offer URLs updated.
 - [ ] Point her standalone `new-year-new-rituals.vercel.app` at `https://ranchomoonrise.com/new-year-retreat/` (redirect), so there's one canonical page.
 - [ ] After Jan 24, 2027: pull the "New Year Retreat" nav link and redirect `/new-year-retreat/` to `/events/`.
 
