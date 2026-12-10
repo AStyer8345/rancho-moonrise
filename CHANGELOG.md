@@ -2774,3 +2774,5 @@ Launch-blocker sweep and conversion sharpening across the primary pages, ahead o
 - 2026-12-10 — Ashley's live retreat edits: remove horseshoe caption, update photo note to “create space to come back to yourself.”, link all five ticket CTAs and Event offer URLs directly to Square. Page commit `cf0c3c5`.
 
 - 2026-12-10 — Ashley: changed the retreat lodging section heading to “Meet us at the ranch.”, retaining the two-line layout and italic second line.
+
+- 2026-12-10 — Ashley: Sunday retreat schedule now lists “Morning yoga class”; removed horseback riding from the Sunday activities.

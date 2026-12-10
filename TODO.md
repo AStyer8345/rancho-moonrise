@@ -1,5 +1,7 @@
 # Rancho Moonrise — TODO
 
+- [x] 2026-12-10 — Update Sunday retreat schedule to Morning yoga class and remove horseback riding.
+
 - [x] 2026-12-10 — Change live retreat lodging heading to “Meet us at the ranch.”
 
 - [x] 2026-12-10 — Apply Ashley's live retreat captions: remove text beneath the horseshoe and set photo note to “create space to come back to yourself.”

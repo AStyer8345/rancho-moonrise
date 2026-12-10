@@ -73,6 +73,8 @@ The 4 accommodation files are literally 340×340 thumbnails masquerading as cont
 
 ## Last Worked On
 
+- 2026-12-10 — Ashley changed the retreat Sunday schedule to “Morning yoga class” and removed horseback riding from that schedule.
+
 - 2026-12-10 — Ashley changed the live retreat lodging heading from “Make yourself at ranch.” to “Meet us at the ranch.”
 
 - 2026-12-10 — Ashley requested live retreat updates: removed only the horseshoe's “Come as you are” caption, changed the photo note to “create space to come back to yourself.”, and linked all five ticket CTAs (including mobile sticky CTA) and both Event offers directly to her Square checkout. Page commit: `cf0c3c5`.
