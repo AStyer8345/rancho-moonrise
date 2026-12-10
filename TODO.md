@@ -1,5 +1,7 @@
 # Rancho Moonrise — TODO
 
+- [x] 2026-12-10 — Change live retreat lodging heading to “Meet us at the ranch.”
+
 - [x] 2026-12-10 — Apply Ashley's live retreat captions: remove text beneath the horseshoe and set photo note to “create space to come back to yourself.”
 
 - [x] 2026-11-24 — Wedding blog 1/6: publish outdoor wedding rain-plan and guest-comfort guide to blog only, including metadata, blog discovery and sitemap.

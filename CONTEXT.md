@@ -73,6 +73,8 @@ The 4 accommodation files are literally 340×340 thumbnails masquerading as cont
 
 ## Last Worked On
 
+- 2026-12-10 — Ashley changed the live retreat lodging heading from “Make yourself at ranch.” to “Meet us at the ranch.”
+
 - 2026-12-10 — Ashley requested live retreat updates: removed only the horseshoe's “Come as you are” caption, changed the photo note to “create space to come back to yourself.”, and linked all five ticket CTAs (including mobile sticky CTA) and both Event offers directly to her Square checkout. Page commit: `cf0c3c5`.
 
 - 2026-12-10 — Published `/new-year-retreat/` (New Year, New Rituals — Rancho Moonrise × Makie Moves, Jan 23–24, 2027), folded in from Ashley's standalone `new-year-new-rituals.vercel.app`. Restyled to site fonts/tokens, inline base64 images (1.4 MB) moved to `site/images/new-year-retreat/` (~420 KB WebP), Event JSON-LD, sitemap + route. "New Year Retreat" added to desktop + mobile nav on all 41 public pages. Fixed pre-existing desktop nav overflow at 960–1599px in `styles.css`.

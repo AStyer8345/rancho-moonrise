@@ -2772,3 +2772,5 @@ Launch-blocker sweep and conversion sharpening across the primary pages, ahead o
 - 2026-12-10 — rancho-site-daily: `/horses/` gained `<link rel="preconnect">` to `uuqedsvjlkeszrbwzizl.supabase.co`, the host for all 11 page images including the `fetchpriority="high"` hero. No `crossorigin`, because image loads use the non-CORS pool. Gate: 40/40 routes 200, schema 40/40, AEO 25/40, rebase still stuck. Logged nine "2026"-titled posts for a January refresh. The wedding Tuesday publisher is outside the Claude scheduler. Run-log `run-logs/2026-12-10-seo.md`.
 
 - 2026-12-10 — Ashley's live retreat edits: remove horseshoe caption, update photo note to “create space to come back to yourself.”, link all five ticket CTAs and Event offer URLs directly to Square. Page commit `cf0c3c5`.
+
+- 2026-12-10 — Ashley: changed the retreat lodging section heading to “Meet us at the ranch.”, retaining the two-line layout and italic second line.
