@@ -1,5 +1,9 @@
 # Rancho Moonrise — Changelog
 
+## 2026-12-11
+
+- **rancho-site-daily:** `/new-year-retreat/` meta description cut from 213 to 149 characters so the whole snippet fits in search results; dates, activities and both prices kept, plus "overnight programming". Title (about 82 characters) left as is because shortening it drops the Makie Moves credit. Gate: 41/41 routes 200, JSON-LD and breadcrumbs on all of them, AEO 25/41. Run-log: `run-logs/2026-12-11-seo.md`.
+
 ## 2026-12-10
 
 - **New Year Retreat page:** added `site/pages/new-year-retreat.html`, live at `/new-year-retreat/` (rewrite in `vercel.json`, sitemap entry). Source: Ashley's standalone page `new-year-new-rituals.vercel.app`. Copy, prices ($129 day / $299 overnight), Square checkout and Cloudbeds (1/23–1/24) links kept exactly as hers.
