@@ -140,7 +140,7 @@ Found 2026-09-09 by `rancho-site-daily`; landed the same day by `rancho-review-m
 
 - [x] 2026-12-10 — Ashley explicitly confirmed the same Square checkout for all retreat ticket links and buttons; all five CTAs and both Event offer URLs updated.
 - [ ] Point her standalone `new-year-new-rituals.vercel.app` at `https://ranchomoonrise.com/new-year-retreat/` (redirect), so there's one canonical page.
-- [ ] After Jan 24, 2027: pull the "New Year Retreat" nav link and redirect `/new-year-retreat/` to `/events/`.
+- [ ] After Jan 24, 2027: pull the "New Year Retreat" nav link and redirect `/new-year-retreat/` to `/events/` Also remove the in-content retreat links added 2026-12-12 on `/blog/yoga-retreat-near-austin/` (paragraph + Related link) and `/blog/horses-pilates-private-event-austin/` (example sentence).
 - [ ] Optional: the page title is about 82 characters and gets truncated in search. Shortening it means dropping "× Makie Moves". Ashley's call. (added 2026-12-11 by `rancho-site-daily`)
 
 ## 🔥 NEEDS ADAM / OWNER — main checkout is stuck mid-rebase; 8 commits unpushed — added 2026-09-20 by `rancho-site-daily`
