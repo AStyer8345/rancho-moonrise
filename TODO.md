@@ -1391,3 +1391,5 @@ All 17 customer-facing HTML pages + `js/main.js` swept clean of banned terms. Li
 - [x] 2026-12-02 — Published and live-verified horse series topic 2, marked published in content/horse-blog-series.json. Next topic: Horses + Pilates: A Private Event Idea in Austin.
 
 - [x] 2026-12-09 — Published and live-verified horse series topic 3; marked published in content/horse-blog-series.json. Next topic: Best Bachelorette Ideas for Austin.
+
+- [x] 2026-12-12 — Updated only the “Arrive. Exhale.” Saturday afternoon list on /new-year-retreat/ to Ashley’s six supplied activities, including Horseback rides, Creative workshop, and the wellness experience refreshment line.
