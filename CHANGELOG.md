@@ -2786,3 +2786,4 @@ Launch-blocker sweep and conversion sharpening across the primary pages, ahead o
 ## 2026-12-12 — rancho-site-daily
 - `/new-year-retreat/` linked in context from `/blog/yoga-retreat-near-austin/` (an overnight-section paragraph and the first Related link) and `/blog/horses-pilates-private-event-austin/` (an example sentence in the public-events paragraph). In-content inbound pages 0 → 2.
 - Gate: 41/41 routes 200, JSON-LD on all 41, AEO 25/41 unchanged. Run-log: `run-logs/2026-12-12-seo.md`.
+- 2026-12-11 — rancho-review-monitor RUN_084: read 21 Airbnb reviews (first time text was readable) and Google 155 @ 4.8 across 3 platforms; resolved the airbnb-review-text blocker and the count half of google-reviews-count; drafted 7 responses.

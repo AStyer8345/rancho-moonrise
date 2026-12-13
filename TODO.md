@@ -110,7 +110,8 @@ Found 2026-09-09 by `rancho-site-daily`; landed the same day by `rancho-review-m
 
 ## 🔥 NEEDS ADAM — Airbnb: 3 Rancho listings, 21 reviews, four 3★, reply coverage never checked (~1 min) — added 2026-09-20 by `rancho-review-monitor` RUN_079, updated 2026-12-09 RUN_083
 
-- [ ] **2026-12-09 (RUN_083): 10 new Airbnb reviews since 9/28, two of them 3★.** Open the Airbnb host dashboard (Ashley is co-host) and read the **four 3★ reviews**: three on the Glamping Tent w/ Private Bathroom (`/rooms/1284193976615696223`, now 3.80★ / 5) and one on the Bunkhouse Safari Tent (`/rooms/1284213223278884167`, now 4.2★ / 5). Are they replied to? Paste the review text into this repo and the next run drafts replies in Ashley's voice. Nothing is drafted: the text is unreadable by the agent, and a draft would be invented.
+- [x] ~~2026-12-09 (RUN_083): read the four 3★ Airbnb reviews~~ → **done by the agent 2026-12-11 (RUN_084)**: review text is now readable. Joseph's 3★ (Apr 2025) has a reply; the other three do not.
+- [ ] **2026-12-11 (RUN_084): paste 7 Airbnb reply drafts** from `brand/review-log/2026-12-11.md`, Jules (3★, Oct 2026) first. Fill the bracketed CONFIRM notes before posting. Only 1 of 21 Airbnb reviews has a host reply.
 - [ ] Also confirm which listing holds the **6 unaccounted reviews**: host total is 27 @ 4.52, but the three located listings sum to 21 (5 + 11 + 5).
 - [ ] **Google (cross-task, 2026-12-09):** the 12-03 audit read GBP at 152 @ 4.8 with a 2★ (Samantha James) and two 1★ unanswered. Review-monitor can't read GBP, so it can't confirm. If accurate, those replies come first.
 - [ ] (low) Hipcamp listing URL now redirects to the Texas camping index (RUN_083, watch 1 of 3). Delisted? The homepage still links to it.

@@ -2916,3 +2916,35 @@ No review-reply RESOLVED entries since 2026-04-15. Two drafts (Cassie Google 5�
 
 ### Ownership violation check
 `rancho-biweekly-audit` (12-03) wrote Google review counts and unreplied claims into CONTEXT.md. It is an audit with its own live read rather than a stale carry, so it is logged here as a cross-task source and not treated as a violation.
+
+---
+
+## RUN_084 — 2026-12-11 12:47 CT (finished 2026-12-12)
+
+Worktree `../rancho-moonrise-review-20261211` off `origin/main` (`49c3d59`). Status **URGENT**. Changed method instead of repeating curl: rendered pages in the built-in browser.
+
+**Two blockers healed.** Airbnb review text is readable (all 21 bodies, reply state visible). Google count/rating readable via rendered Maps: **155 @ 4.8** (145/5/0/1/4), first live read since 2026-05-19.
+
+**Airbnb reply coverage: 1 of 21.** Unreplied 3★: Jules (Oct 2026), Joey Michael (Oct 2026), Allison (Jul 2025). 7 drafts for ≤4★ written to `brand/review-log/2026-12-11.md`.
+
+### Re-Verify Gate log
+```
+[2026-12-11 12:47] re-verify google-reviews-count            — changed    — live=155@4.8 (rendered Maps) prior=130@4.9 (2026-05-19)
+[2026-12-11 12:47] re-verify google-unreplied                — not_verifiable — live=review list sign-in gated prior=1 (2026-05-19, retired)
+[2026-12-11 12:47] re-verify airbnb-aggregates               — still_true — live=3.80/5, 4.82/11, 4.2/5, host 27@4.52 prior=same
+[2026-12-11 12:47] re-verify airbnb-review-reply-coverage    — resolved   — live=1 of 21 replied, 3x 3star unreplied prior=not_verifiable
+[2026-12-11 12:47] re-verify resortpass-aggregate            — still_true — live=57@4.7 prior=57@4.7
+[2026-12-11 12:47] re-verify hipcamp-listing                 — inconclusive — live=200 empty JS shell prior=307 redirect (watch 1/3, not advanced)
+[2026-12-11 12:47] re-verify theknot/facebook/expedia/tripadvisor — not_reconfirmed — not read this run
+[2026-12-11 12:47] re-verify two-drafts-unposted             — still_true — done-log has no review-reply RESOLVED since 2026-04-15
+```
+**Tally:** 2 still_true · 1 changed · 1 resolved · 1 inconclusive · 1 not_verifiable · 4 not_reconfirmed. 7 drafts written.
+
+### FLAG_FOR_ADAM
+1. Airbnb: 3 unreplied 3★ reviews. Drafts ready (Jules first).
+2. Google is now 155 @ 4.8, with 1×2★ and 4×1★. This task still can't see reply state; the 12-03 audit says they're unanswered.
+3. Patterns: tent noise (4 of 10 tent reviews), coffee (2 Tiny Home reviews), Value is the lowest tent subscore.
+4. Knot Haylee 1★ and Cassie 5★ drafts still unposted.
+
+### Ownership violation check
+None new.

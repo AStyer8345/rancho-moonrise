@@ -201,3 +201,9 @@ Append-only. If a live verification path fails 3 consecutive runs for the same c
 - **Resolution path:** 30 seconds in the Airbnb host dashboard (Ashley is co-host). Read the two 3★ reviews and whether they have public responses, then paste the text into `brand/review-log/`. A real draft follows on the next run. The only automated alternative is a paid rendering scraper (e.g. an Apify Airbnb-reviews actor). That is a spend decision for Adam, and it's the same remedy the other blocked platforms name.
 - **Re-test cadence:** re-run the `WebFetch` aggregate check every run, since it's cheap and still working. Re-attempt review text only when a new path exists.
 - **Logged:** 2026-09-27
+
+## RESOLVED 2026-12-11 (RUN_084): airbnb-review-text
+Rendered `/rooms/{id}/reviews` dialog in the built-in browser shows full bodies and host responses. All 21 reviews read; 1 has a host reply. The curl payload never carried text; the fix was changing method, not retrying.
+
+## PARTIALLY RESOLVED 2026-12-11 (RUN_084): google-reviews-count
+Count and rating readable again via rendered Google Maps (logged out): 155 @ 4.8. Reply coverage is still blocked because the review list needs sign-in. Keep the reply half open.
