@@ -73,6 +73,8 @@ The 4 accommodation files are literally 340×340 thumbnails masquerading as cont
 
 ## Last Worked On
 
+- 2026-12-12 — Updated only the “Arrive. Exhale.” Saturday afternoon list on /new-year-retreat/ to Ashley’s six supplied activities, including Horseback rides, Creative workshop, and the wellness experience refreshment line.
+
 - 2026-12-10 — Ashley added “The dress code is Cowgirl Chic.” to the retreat Saturday evening paragraph.
 
 - 2026-12-10 — Ashley changed the retreat Sunday schedule to “Morning yoga class” and removed horseback riding from that schedule.
