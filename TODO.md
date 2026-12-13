@@ -1393,3 +1393,5 @@ All 17 customer-facing HTML pages + `js/main.js` swept clean of banned terms. Li
 - [x] 2026-12-09 — Published and live-verified horse series topic 3; marked published in content/horse-blog-series.json. Next topic: Best Bachelorette Ideas for Austin.
 
 - [x] 2026-12-12 — Updated only the “Arrive. Exhale.” Saturday afternoon list on /new-year-retreat/ to Ashley’s six supplied activities, including Horseback rides, Creative workshop, and the wellness experience refreshment line.
+
+- [x] 2026-12-12 — Matched the Day Retreat ticket card on /new-year-retreat/ to Ashley’s six updated activities and changed its introduction to “All the movement, mindfulness, and ranch magic of our Saturday afternoon experience included in ticket:”.
