@@ -2790,3 +2790,5 @@ Launch-blocker sweep and conversion sharpening across the primary pages, ahead o
 - 2026-12-12 — rancho-review-monitor RUN_085: re-read Google, Airbnb (3 listings + reply state) and ResortPass, all unchanged; 0 new reviews, 0 drafts; Hipcamp redirect watch advanced to 2 of 3.
 
 - 2026-12-12 — Updated only the “Arrive. Exhale.” Saturday afternoon list on /new-year-retreat/ to Ashley’s six supplied activities, including Horseback rides, Creative workshop, and the wellness experience refreshment line.
+
+- 2026-12-12 — Matched the Day Retreat ticket card on /new-year-retreat/ to Ashley’s six updated activities and changed its introduction to “All the movement, mindfulness, and ranch magic of our Saturday afternoon experience included in ticket:”.
