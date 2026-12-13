@@ -73,6 +73,8 @@ The 4 accommodation files are literally 340×340 thumbnails masquerading as cont
 
 ## Last Worked On
 
+- 2026-12-12 — Added EARLY BIRD PRICING above both retreat ticket prices ($129 day / $249 overnight); synchronized the overnight FAQ, social/search descriptions and Event offer pricing. Parsed Event JSON-LD successfully.
+
 - 2026-12-12 — Replaced the retreat lodging introduction with Ashley’s welcome message; kept the Overnight Retreat Pass clarification and bold separate room reservation/purchase requirement.
 
 - 2026-12-12 — Updated the Overnight Retreat ticket card on /new-year-retreat/ to Ashley’s eight inclusions, adding Wine & mezcal cocktails and Sunday yoga, and specifying Sunday morning coffee, tea & breakfast.
