@@ -207,3 +207,6 @@ Rendered `/rooms/{id}/reviews` dialog in the built-in browser shows full bodies 
 
 ## PARTIALLY RESOLVED 2026-12-11 (RUN_084): google-reviews-count
 Count and rating readable again via rendered Google Maps (logged out): 155 @ 4.8. Reply coverage is still blocked because the review list needs sign-in. Keep the reply half open.
+
+## WATCH (2 of 3): hipcamp-listing-redirect
+Direct listing URL `/en-US/land/texas-rancho-moonrise-dw9hklej` returns 307 to `/en-US/d/united-states/texas/camping/all`. Seen 2026-12-09 (RUN_083) and 2026-12-12 (RUN_085). RUN_084 got an inconclusive 200 JS shell and didn't count. A third redirect makes this a blocker. Resolution: check the Hipcamp host dashboard for listing status. Re-test every run.

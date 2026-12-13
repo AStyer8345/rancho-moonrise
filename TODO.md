@@ -114,7 +114,7 @@ Found 2026-09-09 by `rancho-site-daily`; landed the same day by `rancho-review-m
 - [ ] **2026-12-11 (RUN_084): paste 7 Airbnb reply drafts** from `brand/review-log/2026-12-11.md`, Jules (3★, Oct 2026) first. Fill the bracketed CONFIRM notes before posting. Only 1 of 21 Airbnb reviews has a host reply.
 - [ ] Also confirm which listing holds the **6 unaccounted reviews**: host total is 27 @ 4.52, but the three located listings sum to 21 (5 + 11 + 5).
 - [ ] **Google (cross-task, 2026-12-09):** the 12-03 audit read GBP at 152 @ 4.8 with a 2★ (Samantha James) and two 1★ unanswered. Review-monitor can't read GBP, so it can't confirm. If accurate, those replies come first.
-- [ ] (low) Hipcamp listing URL now redirects to the Texas camping index (RUN_083, watch 1 of 3). Delisted? The homepage still links to it.
+- [ ] Hipcamp listing URL redirects to the Texas camping index (RUN_083 + RUN_085 2026-12-12, watch 2 of 3). Check listing status in the Hipcamp host dashboard. Delisted? The homepage still links to it.
 - Still open as of 2026-09-25 (RUN_080): aggregates unchanged, review text still unreadable by the agent.
 - **2026-09-27 (RUN_081): the agent's automated paths are exhausted.** Blocker `airbnb-review-text` is open (3 of 3): the public API returns 404, the reviews query is lazy-loaded, and the in-app browser hangs in unattended runs. A human look in the host dashboard is now the only free path. The alternative is a paid rendering scraper, which is your call.
 - [ ] (low) Swimply: is `swimply.com/pooldetails/54117` ("Rancho Moonrise Pool") still active? It shows in search but the page 404s. If it's live, it is another review surface. Added 2026-09-25 by RUN_080.

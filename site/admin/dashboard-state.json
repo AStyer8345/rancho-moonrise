@@ -1,6 +1,6 @@
 {
   "review_monitor": {
-    "last_run": "2026-12-11T19:30:00Z",
+    "last_run": "2026-12-13T00:30:00Z",
     "status": "urgent",
     "status_reason": "Google rating 4.9 -> 4.8 vs last aggregate; 3 Airbnb 3star reviews unreplied; Knot 1star unreplied",
     "new_reviews_pending_response": 7,
@@ -12,7 +12,7 @@
         "posted": "2026-10",
         "draft_location": "brand/review-log/2026-12-11.md",
         "draft_status": "awaiting Ashley to paste",
-        "re_verified": "2026-12-11 rendered reviews dialog"
+        "re_verified": "2026-12-12 rendered reviews dialog (RUN_085): still unreplied"
       },
       {
         "platform": "airbnb",
@@ -21,7 +21,7 @@
         "posted": "2026-10",
         "draft_location": "brand/review-log/2026-12-11.md",
         "draft_status": "awaiting Ashley to paste",
-        "re_verified": "2026-12-11 rendered reviews dialog"
+        "re_verified": "2026-12-12 rendered reviews dialog (RUN_085): still unreplied"
       },
       {
         "platform": "airbnb",
@@ -66,7 +66,7 @@
         "posted": "2025-07",
         "draft_location": "brand/review-log/2026-12-11.md",
         "draft_status": "awaiting Ashley to paste",
-        "re_verified": "2026-12-11 rendered reviews dialog"
+        "re_verified": "2026-12-12 rendered reviews dialog (RUN_085): still unreplied"
       },
       {
         "platform": "the_knot",

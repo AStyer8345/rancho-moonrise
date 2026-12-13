@@ -2948,3 +2948,29 @@ Worktree `../rancho-moonrise-review-20261211` off `origin/main` (`49c3d59`). Sta
 
 ### Ownership violation check
 None new.
+
+---
+
+## RUN_085 — 2026-12-12 18:30 CT
+
+Worktree `../rancho-moonrise-review-20261212` off `origin/main` (`e52142a`). Same-day re-read after RUN_084. Status **URGENT** (carried: 3 unreplied Airbnb 3★). Built-in browser rendering, same method as RUN_084.
+
+### Re-Verify Gate log
+```
+[2026-12-12 18:30] re-verify google-reviews-count            — still_true — live=155@4.8 (rendered Maps) prior=155@4.8
+[2026-12-12 18:30] re-verify google-unreplied                — not_verifiable — live=review list sign-in gated prior=not_verifiable
+[2026-12-12 18:30] re-verify airbnb-aggregates               — still_true — live=3.8/5, 4.82/11, 4.2/5 prior=same
+[2026-12-12 18:30] re-verify airbnb-review-reply-coverage    — still_true — live=only Joseph has a host response; Jules, Allison, Joey Michael 3star unreplied prior=same
+[2026-12-12 18:30] re-verify resortpass-aggregate            — still_true — live=57@4.7 (curl 200) prior=57@4.7
+[2026-12-12 18:30] re-verify hipcamp-listing                 — watch 2/3 — live=307 -> /d/united-states/texas/camping/all prior=12-09 307 (1/3), 12-11 inconclusive
+[2026-12-12 18:30] re-verify theknot/facebook/expedia/tripadvisor — not_reconfirmed — not read this run
+```
+**Tally:** 5 still_true · 1 watch advanced · 1 not_verifiable · 4 not_reconfirmed. 0 new reviews, 0 drafts (RUN_084's 7 still stand).
+
+### FLAG_FOR_ADAM
+1. Airbnb: Jules, Allison, Joey Michael (3★) still unreplied. Drafts in `brand/review-log/2026-12-11.md`.
+2. Hipcamp listing URL redirected to the Texas index on two reads (12-09, 12-12). One more and it becomes a blocker. Worth 30 seconds in the Hipcamp host dashboard to see if the listing was unpublished; the homepage still links to it.
+3. Google reply state is still unreadable here. The 12-03 audit says the 2★ and 1★ reviews are unanswered.
+
+### Ownership violation check
+None new.

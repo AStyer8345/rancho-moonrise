@@ -1,0 +1,42 @@
+{
+  "run": 85,
+  "fetched": "2026-12-13T00:30:00Z",
+  "google_maps_rendered": {
+    "count": 155,
+    "rating": 4.8,
+    "review_list": "sign-in gated"
+  },
+  "airbnb": {
+    "listings": {
+      "1284193976615696223": [
+        3.8,
+        5
+      ],
+      "1277623094650338119": [
+        4.82,
+        11
+      ],
+      "1284213223278884167": [
+        4.2,
+        5
+      ]
+    },
+    "host_responses_seen": [
+      "Joseph (tent 1284193976615696223)"
+    ],
+    "unreplied_low_star_still_unreplied": [
+      "Jules",
+      "Allison",
+      "Joey Michael"
+    ]
+  },
+  "resortpass": {
+    "http": 200,
+    "reviewCount": 57,
+    "ratingValue": 4.7
+  },
+  "hipcamp": {
+    "http": 307,
+    "location": "https://www.hipcamp.com/en-US/d/united-states/texas/camping/all"
+  }
+}
