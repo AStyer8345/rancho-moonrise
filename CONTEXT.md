@@ -73,6 +73,8 @@ The 4 accommodation files are literally 340×340 thumbnails masquerading as cont
 
 ## Last Worked On
 
+- 2026-12-12 — Replaced the retreat lodging introduction with Ashley’s welcome message; kept the Overnight Retreat Pass clarification and bold separate room reservation/purchase requirement.
+
 - 2026-12-12 — Updated the Overnight Retreat ticket card on /new-year-retreat/ to Ashley’s eight inclusions, adding Wine & mezcal cocktails and Sunday yoga, and specifying Sunday morning coffee, tea & breakfast.
 
 - 2026-12-12 — Matched the Day Retreat ticket card on /new-year-retreat/ to Ashley’s six updated activities and changed its introduction to “All the movement, mindfulness, and ranch magic of our Saturday afternoon experience included in ticket:”.
