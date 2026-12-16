@@ -45,12 +45,15 @@
     {
       "number": 4,
       "topic": "Best Bachelorette Ideas for Austin",
-      "status": "deployment_pending",
+      "status": "published",
       "title": "Best Bachelorette Ideas for Austin: Horses, Art & More",
       "url": "https://ranchomoonrise.com/blog/best-bachelorette-ideas-austin/",
       "path": "site/pages/best-bachelorette-ideas-austin.html",
       "publicationDate": "2026-12-16",
-      "preparedAt": "2026-12-16T08:12:56-06:00"
+      "preparedAt": "2026-12-16T08:12:56-06:00",
+      "publicationCommit": "c88d0f8e88afa0c087b34ef454b5a063bd5e3d3a",
+      "verifiedDate": "2026-12-16",
+      "verification": "Vercel deployment success; canonical live article HTTP 200 with expected content and metadata; live blog index and sitemap entries verified via hosting fetch."
     },
     {
       "number": 5,
