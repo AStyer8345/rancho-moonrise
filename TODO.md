@@ -497,22 +497,39 @@ The image (all sizes: 480/1024/1920/2560 + .jpg) is the **front of The Lodge**: 
 
 **Do not re-surface the old framing.** The pre-2026-07-15 version of this item asked you to either settle the byline or pause the task. Both are resolved — the task is correctly unpaused in GOALS.md → Keep running, and it is shipping. This item is now scoped only to the testimonial approval above.
 
+### NEEDS ADAM — From 2026-12-17 Bi-Weekly Audit
+
+Source: `site/audits/2026-12-17-business-audit.html`. Ordered by impact. Item 1 expires Sunday 12/20.
+
+1. **Fix the Horses & Pilates start time before Sunday 12/20 (~2 min, events admin).** `/events/` says 12:00 PM. The Square ticket says check-in 9:30 AM, class 10 AM; the Google post says 10 AM to 1 PM. The event is sold out, so message ticket holders the right time too.
+2. **Check the tent heater, then reply to Andre Ziegler's 2★ (~12/14).** He reported a wall heater that could not keep up and an E9 error on night three, plus an empty main building and no coffee. Test every tent and cabin heater before the 1/23 retreat overnight. Hold the 11/30 and 12/7 GBP drafts (both sell heated cabins) until then.
+3. **Reply to Stacey Kawakami's 1★ (~7 weeks).** Draft in the 10/27 review report. It is the last of the three low reviews from the 12-03 list.
+4. **Post the Airbnb replies (~15 min).** Seven drafts in `brand/review-log/2026-12-11.md`, Jules (3★) first. 1 of 21 reviews has a reply.
+5. **The Knot, one login (~15 min).** Post the Haylee L. reply (294 days). Rewrite the description: it carries the banned adjective, a fixed unit count and a 50-guest figure (read live 12/17).
+6. **Fix the ZIP on the retreat Square checkout.** It says 78722; the ranch is 78653. Add start times to the nine calendar events that show none.
+7. **Check why the Rancho scheduled tasks went quiet.** No output from 12/13 to 12/16. Weekly metrics missed 12/9 and 12/16; competitive read missed 12/7 and 12/14; Tuesday wedding guides stopped after 11/24.
+8. **Approve the homepage review-count fix (~1 min to approve).** "125+", "125" and `reviewCount: 125` at 4.9 → 159 at 4.8. Open since 9/24. The homepage "walk to coffee in your slippers" line also needs coffee behind it.
+9. **Fix the stuck main checkout (~15 min, with a session watching).** 90 days, 232 commits behind. 10 review reports and 6 post drafts exist only there; 52 leftover working folders sit beside it.
+10. **Hipcamp and WeddingWire.** Both listing URLs still redirect (Hipcamp 12/12, WeddingWire 12/17). Log in to each. Remove the homepage Hipcamp link until the listing is confirmed.
+11. **Before the 1/10 Bridal Sip & See:** wedding proposal and in-person discount loaded in HoneyBook.
+12. **Carried, unchanged:** claim TripAdvisor (`d33307272`, 252 days); GA4 / GTM ID; one capacity number (175 / 200 / 250+ / 1,000+ / 300+ on The Knot); trace one real inquiry; corporate-retreat HoneyBook flow; social follower screenshots; testimonial T-001.
+
 ### NEEDS ADAM — From 2026-12-03 Bi-Weekly Audit
 
 Source: `site/audits/2026-12-03-business-audit.html`. Ordered by impact. Items 1–3 are one sitting, under an hour, and decide whether the next audit reads GBP back to C+ or better.
 
-1. **Answer the three low Google reviews (~15 min, needs Ashley's facts).** Samantha James 2★ (~11/22, photoshoot, no photos delivered; draft on hold in the 11/24 report until Ashley says who shot it and where the gallery is). Stacey Kawakami 1★ (~5 weeks, draft in the 10/27 report). Joaly Segura Cervantes 1★ (4+ months, draft in the 10/13 report). The 2★ took the rating 4.9 → 4.8. 17 of 152 replied.
+1. **[2 of 3 DONE, confirmed live 12/17: Samantha James and Joaly Segura Cervantes answered. Stacey Kawakami still open.]** **Answer the three low Google reviews (~15 min, needs Ashley's facts).** Samantha James 2★ (~11/22, photoshoot, no photos delivered; draft on hold in the 11/24 report until Ashley says who shot it and where the gallery is). Stacey Kawakami 1★ (~5 weeks, draft in the 10/27 report). Joaly Segura Cervantes 1★ (4+ months, draft in the 10/13 report). The 2★ took the rating 4.9 → 4.8. 17 of 152 replied.
 2. **Check Hipcamp and WeddingWire (~10 min).** Both listing URLs redirected to category pages again on 12/1, third weekly read. Log in to each. Until Hipcamp is confirmed live, approve removing the Hipcamp link from the homepage (it still points at that URL).
 3. **Fix the stuck main checkout (~15 min, with a session watching).** Detached HEAD mid-rebase since 9/18, now 185 commits behind `origin/main`. Untracked in it and not on the live repo: 10 review reports (9/29 → 12/1), 5 GBP post drafts, the 10/15 and 11/5 audits. Same path as before: abort the rebase, copy the untracked and modified files out, reset to `origin/main`, re-apply what is worth keeping. Don't pop `stash@{0}` blindly. Then clear the 35+ leftover `rancho-moonrise-*` worktree folders.
 4. **Approve the homepage review-count fix (~1 min to approve, 5 min to ship).** Hero "125+", reviews block "125", schema `reviewCount: 125` at 4.9. Live is 152 at 4.8. Open since 9/24.
-5. **Post the safe replies in one batch (~20 min).** Google 5★: Nashali Trujillo, Sydney, Cynthia Lopez, plus the 11/10 and October drafts. Facebook: Desert Darling Events. Expedia: four drafts from 11/17. The Knot: Haylee L., 280 days. Airbnb: Meridith (confirm the hot tub answer with Ashley first).
+5. **[Sydney and Cynthia Lopez DONE, confirmed live 12/17.]** **Post the safe replies in one batch (~20 min).** Google 5★: Nashali Trujillo, Sydney, Cynthia Lopez, plus the 11/10 and October drafts. Facebook: Desert Darling Events. Expedia: four drafts from 11/17. The Knot: Haylee L., 280 days. Airbnb: Meridith (confirm the hot tub answer with Ashley first).
 6. **Claim TripAdvisor (`d33307272`) (~20 min).** 0 reviews, no photos, unclaimed. 238 days since baseline.
 7. **Supply the GA4 / GTM ID (~2 min).** `ga4MeasurementId: ''` still blank live 12/3.
 8. **GBP upkeep.** Photos last added 235 days ago (12/1 manager card): upload ten current ones, horses and fire pits included. Confirm in Publer whether anything has posted since 4/13; eleven drafts since 9/21, none marked posted.
 9. **Ashley decisions (one each):** event capacity (`/host-your-event/` says 200 and 1,000+, `/weddings/` title says 200, The Knot says 300+); whether wedding pricing is now public (dollar figures are live on `/weddings/`, VOICE-GUIDE still says tours only); how a horse photoshoot gets delivered to the guest.
 10. **Listing copy.** Take the banned adjective out of the Airbnb description (read 12/1) and recheck The Knot description (opening lines read clean 12/3; the 11/30 intel read still found the banned sentence and a fixed unit count).
 11. **Check why the 12/1 Tuesday wedding guide did not publish** (flagged by site-daily 12/3).
-12. **Carried, unchanged:** GSC indexing request on `/safari-tents-near-austin/`; trace one real inquiry form → draft and note the response time; corporate-retreat HoneyBook flow; $25–30 day pass test; screenshot the four social follower counts; approve testimonial T-001.
+12. **Carried, unchanged:** ~~GSC indexing request on `/safari-tents-near-austin/`~~ (now shows in search, 12/9 and 12/17); trace one real inquiry form → draft and note the response time; corporate-retreat HoneyBook flow; $25–30 day pass test; screenshot the four social follower counts; approve testimonial T-001.
 
 ### NEEDS ADAM — From 2026-11-19 Bi-Weekly Audit
 
@@ -1299,6 +1316,12 @@ All 17 customer-facing HTML pages + `js/main.js` swept clean of banned terms. Li
 - [ ] Upload more owner photos to GBP (Task 27)
 
 ## Done
+
+### December 17, 2026 (confirmed by the bi-weekly audit)
+- [x] Reply to the Samantha James 2★ on Google (live, dated about a week before 12/17)
+- [x] Reply to the Joaly Segura Cervantes 1★ on Google (same)
+- [x] First confirmed Google post since April: Horses & Pilates event, 12/7
+- [x] `/safari-tents-near-austin/` shows in search (#3 on "safari tent Austin TX")
 
 - [x] 2026-09-20 — Add Adam Styer contributor bio, mortgage backlink and footer-only discovery at `/website-credits/`.
 

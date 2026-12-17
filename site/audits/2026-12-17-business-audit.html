@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Rancho Moonrise — Bi-Weekly Business Audit (December 17, 2026)</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital@0;1&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', sans-serif; background: #FAF7F2; color: #2D2A26; line-height: 1.7; }
+  .container { max-width: 900px; margin: 0 auto; padding: 40px 24px; }
+  h1 { font-family: 'Lora', serif; font-size: 2.4rem; color: #B6603F; margin-bottom: 8px; }
+  .subtitle { font-size: 0.95rem; color: #8B7D6B; margin-bottom: 48px; }
+  h2 { font-family: 'Lora', serif; font-size: 1.6rem; color: #2D2A26; margin-top: 56px; margin-bottom: 20px; padding-bottom: 8px; border-bottom: 2px solid #B6603F; }
+  h3 { font-size: 1.1rem; font-weight: 600; margin-top: 28px; margin-bottom: 10px; color: #B6603F; }
+  p { margin-bottom: 14px; font-size: 0.95rem; }
+  .grade-card { display: flex; align-items: center; gap: 20px; background: #fff; border-radius: 10px; padding: 20px 24px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+  .grade { font-size: 2rem; font-weight: 700; min-width: 56px; text-align: center; border-radius: 8px; padding: 8px 12px; color: #fff; }
+  .grade-a { background: #31735A; }
+  .grade-b { background: #6B8E5B; }
+  .grade-c { background: #C9842B; }
+  .grade-d { background: #D4714E; }
+  .grade-f { background: #B6603F; }
+  .grade-label { flex: 1; }
+  .grade-label strong { display: block; font-size: 1rem; margin-bottom: 2px; }
+  .grade-label span { font-size: 0.85rem; color: #8B7D6B; }
+  .delta { font-size: 0.78rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; margin-left: 8px; }
+  .delta-up { background: #E8F5E9; color: #2E7D32; }
+  .delta-flat { background: #F5F2EC; color: #8B7D6B; }
+  .delta-down { background: #FFEBEE; color: #C62828; }
+  .rec-box { background: #fff; border-left: 4px solid #B6603F; border-radius: 0 8px 8px 0; padding: 18px 22px; margin-bottom: 16px; }
+  .rec-box.green { border-left-color: #31735A; }
+  .rec-box.amber { border-left-color: #C9842B; }
+  .rec-box strong { color: #2D2A26; }
+  .rec-box p { margin-bottom: 0; font-size: 0.9rem; }
+  .tag { display: inline-block; font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.5px; margin-right: 6px; }
+  .tag-quick { background: #E8F5E9; color: #2E7D32; }
+  .tag-medium { background: #FFF8E1; color: #F57F17; }
+  .tag-major { background: #FFEBEE; color: #C62828; }
+  .summary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px; }
+  @media (max-width: 600px) { .summary-grid { grid-template-columns: 1fr; } h1 { font-size: 1.8rem; } }
+  .stat-card { background: #fff; border-radius: 10px; padding: 20px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+  .stat-card .num { font-size: 2.2rem; font-weight: 700; color: #B6603F; }
+  .stat-card .label { font-size: 0.8rem; color: #8B7D6B; margin-top: 4px; }
+  .toc { background: #fff; border-radius: 10px; padding: 24px; margin-bottom: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+  .toc a { color: #B6603F; text-decoration: none; font-size: 0.9rem; display: block; padding: 4px 0; }
+  .toc a:hover { text-decoration: underline; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.88rem; }
+  th, td { padding: 10px 14px; text-align: left; border-bottom: 1px solid #E8E0D4; }
+  th { font-weight: 600; color: #8B7D6B; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.5px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Rancho Moonrise — Bi-Weekly Business Audit</h1>
+<p class="subtitle">December 17, 2026 &middot; Published audit #6 &middot; Grades measured against 2026-04-09 baseline &middot; 14 days since the December 3 audit</p>
+
+<div class="summary-grid">
+  <div class="stat-card"><div class="num">159 / 4.8★</div><div class="label">Google reviews, read live today. Up 7 since 12/1. A new 2★ landed three days ago and has no reply</div></div>
+  <div class="stat-card"><div class="num">2 of 3</div><div class="label">Low Google reviews flagged last audit that now have an owner reply</div></div>
+  <div class="stat-card"><div class="num">6 / 10</div><div class="label">Tracked non-brand keywords with Rancho in the top 10. Was 7 on 12/2 (0 / 10 at baseline)</div></div>
+  <div class="stat-card"><div class="num">90</div><div class="label">Days the main repo checkout has been stuck. It is 232 commits behind the live site</div></div>
+</div>
+
+<div class="toc" style="margin-top: 32px;">
+<strong style="font-size: 0.85rem; color: #8B7D6B; text-transform: uppercase; letter-spacing: 0.5px;">Contents</strong>
+<a href="#scorecard">1. Grade Matrix — Baseline vs Current</a>
+<a href="#website">2. Website</a>
+<a href="#gbp">3. Google Business Profile</a>
+<a href="#social">4. Social Media</a>
+<a href="#reviews">5. Reviews</a>
+<a href="#booking">6. Booking Flow</a>
+<a href="#honeybook">7. HoneyBook</a>
+<a href="#operations">8. Operations</a>
+<a href="#bottom">9. Bottom Line</a>
+</div>
+
+<div class="rec-box amber">
+<strong>Fix Before Sunday, December 20:</strong>
+<p>The events page says Horses &amp; Pilates starts at 12:00 PM. The Square ticket says check-in at 9:30 AM and class at 10 AM, and the Google post says 10 AM to 1 PM. The event is sold out. Anyone going by the website shows up two hours after class starts.</p>
+</div>
+
+<!-- ===== SCORECARD ===== -->
+<h2 id="scorecard">1. Grade Matrix — Baseline vs Current</h2>
+
+<div class="grade-card"><div class="grade grade-a">A</div><div class="grade-label"><strong>Website <span class="delta delta-flat">B → A (flat since 9/24)</span></strong><span>A retreat page with live ticket links went up, two horse guides published, and the safari tents page finally shows in search. Search slipped from 7 to 6 of 10 tracked keywords. The homepage still says "125+" reviews against a real 159.</span></div></div>
+<div class="grade-card"><div class="grade grade-c">C+</div><div class="grade-label"><strong>Google Business Profile <span class="delta delta-up">D → C+ (up from C on 12/3)</span></strong><span>First move up since April. About a week ago someone answered the Samantha James 2★, the Joaly Segura Cervantes 1★ and at least four 5★ reviews, and an event post went live on 12/7. Held at C+ by a detailed new 2★ with no reply, one 1★ still open, and most older reviews still unanswered.</span></div></div>
+<div class="grade-card"><div class="grade grade-b">B-</div><div class="grade-label"><strong>Social Media <span class="delta delta-flat">B- → B- (mostly unverified)</span></strong><span>A search listing shows Facebook at 1,299 followers, up from the 1,221 carried since September. Instagram and TikTok read the same as before in search. Nothing shows the funnel gaps closed.</span></div></div>
+<div class="grade-card"><div class="grade grade-d">D</div><div class="grade-label"><strong>Review Platforms <span class="delta delta-flat">F → D (flat since 9/24)</span></strong><span>The replies on Google did not reach any other platform. Airbnb text is readable for the first time: 21 reviews, one reply, three unanswered 3★. TripAdvisor is unclaimed at zero. WeddingWire still redirects.</span></div></div>
+<div class="grade-card"><div class="grade grade-b">B+</div><div class="grade-label"><strong>Booking Flow <span class="delta delta-flat">C+ → B+ (flat since 9/24)</span></strong><span>The calendar holds ten dated events through February, each with a ticket link, and Sunday's is sold out at $84. The wrong start time on that same event, and a homepage link to a Hipcamp listing that looks gone, keep this from an A-.</span></div></div>
+<div class="grade-card"><div class="grade grade-b">B</div><div class="grade-label"><strong>HoneyBook <span class="delta delta-flat">B → B (unverified)</span></strong><span>No evidence of any change, sixth published audit in a row. Still no corporate, private-event, or glamping flow on record.</span></div></div>
+<div class="grade-card"><div class="grade grade-b">B-</div><div class="grade-label"><strong>Operations <span class="delta delta-flat">C → B- (flat since 11/19)</span></strong><span>Two things moved in opposite directions. The ranch team answered reviews, posted to Google and launched a ticketed retreat. The scheduled tasks on this Mac left nothing behind between 12/13 and today, and the dashboard metrics are two pulls out of date.</span></div></div>
+
+<!-- ===== WEBSITE ===== -->
+<h2 id="website">2. Website</h2>
+
+<div class="rec-box green">
+<strong>What Shipped in 14 Days:</strong>
+<p>46 commits. <code>/new-year-retreat/</code> went live on 12/10 and into the main menu: a two-day women's retreat with Makie Moves on January 23 and 24, $129 for the day and $249 overnight, with ticket buttons that go straight to Square. Ashley kept refining it through 12/12. Two horse guides published: private Horses + Pilates (12/9) and Austin bachelorette ideas (12/16). The safari tents page got real tent photos and Ashley's byline. Stale 2026 dates came off five pages. Live today: both domains return 200 and the sitemap lists 42 URLs, up from 39.</p>
+</div>
+
+<div class="rec-box amber">
+<strong>Search Slipped One, Gained One:</strong>
+<p>I ran all ten tracked keywords today. Six put Rancho in the top 10: safari tent #3, glamping with pool #4, the local things-to-do guide #5, bachelorette #6, corporate retreat #7, ranch wedding venue #7. "Glamping near austin" dropped out after sitting at #7 on 12/2. Corporate retreat fell from #5. Against that, the safari tents page now ranks on its own query, ending a gap that ran since April. Still unranked: pool day pass, outdoor event venue, and the local wedding-venue term. "Best wedding venues near Austin Texas 2026" returned no Rancho pages. The ranch corporate-retreat query returned five. These are single search samples, not Search Console positions, so one drop is a thing to watch and not yet a trend.</p>
+</div>
+
+<div class="rec-box amber">
+<strong>Defects a Visitor Can See Today:</strong>
+<p>(1) The Horses &amp; Pilates start time is wrong (top of this page). (2) The homepage says "125+ Google reviews" in the hero, "125" in the reviews block, and <code>reviewCount: 125</code> at 4.9 in the schema. Live is 159 at 4.8. First flagged 9/24, 84 days ago. (3) Capacity still reads several ways: 175, 200 and 1,000+ on <code>/host-your-event/</code>, then 200 in the title and 250+ in a card on <code>/weddings/</code>. (4) The homepage tells buyout groups they can "walk to coffee in your slippers." Three guests in the past 14 months, on Google and Airbnb, wrote that they missed having it. (5) Nine of the ten events on the calendar show no start time.</p>
+</div>
+
+<div class="rec-box">
+<strong>Next Actions:</strong>
+<p>1) Correct the December 20 time in the events admin today. 2) Approve the review-count fix: 159 and 4.8 in three spots. 3) Pick one capacity number. 4) Either put coffee in the Lodge or change the homepage line.</p>
+</div>
+
+<!-- ===== GBP ===== -->
+<h2 id="gbp">3. Google Business Profile</h2>
+
+<div class="rec-box green">
+<strong>Somebody Picked Up the Replies:</strong>
+<p>Live read today: 159 reviews at 4.8, made up of 148 five-star, 5 four-star, 2 two-star and 4 one-star. That is seven more than 12/1 and 32 more than baseline. Replies dated "a week ago" now sit under Samantha James (2★), Joaly Segura Cervantes (1★), Jennifer Trotter, Sydney, Cynthia Lopez and Addie Archer. That takes the count from 17 to at least 23. The full list does not load without signing in, so the true number could be higher. The new 5★ reviews include two vendors from the Holiday Honky Tonk Market, a corporate group, and a guest who thanked Monet by name.</p>
+</div>
+
+<div class="rec-box green">
+<strong>First Confirmed Post Since April:</strong>
+<p>An event post for Horses &amp; Pilates went up on 12/7 with a sign-up link, and that event is now sold out. It did not come from the weekly draft file. Twelve drafts have been written since 9/21 and none is marked posted. No 12/14 draft exists.</p>
+</div>
+
+<div class="rec-box amber">
+<strong>A New 2★ That Needs a Person, Not Just a Reply:</strong>
+<p>Andre Ziegler, three days ago, family stay, three nights, about $150 a night. He says the tent's wall heater could not keep up on the coldest night, he reported it, and he was told it was working and given a blanket. On the third night it threw an E9 error and quit. He also describes an empty main building outside Friday and Saturday hours, no coffee, an unheated hot tub, and a staffer who greeted him by asking whether he had hit the front gate. It is the fourth review on Newest sort and has no reply. Stacey Kawakami's 1★, about seven weeks old, has no reply either.</p>
+</div>
+
+<div class="rec-box">
+<strong>On the Replies Themselves:</strong>
+<p>The 5★ replies are warm and specific. The two to unhappy guests explain more than they own. One tells the guest the trouble was the settings on the remote. The other says the photographer is independent, while the site sells photoshoots on its own Horses page. The next person reading is deciding whether to book. Lead with what went wrong for the guest, say what changed, and keep it to three or four sentences.</p>
+</div>
+
+<div class="rec-box">
+<strong>Next Actions:</strong>
+<p>1) Check that tent's heater, then reply to Andre with what was found. 2) Reply to Stacey Kawakami (draft in the 10/27 report). 3) Hold the 11/30 and 12/7 post drafts until cabin heat is confirmed, since both sell heated cabins. 4) Post the January events the same way as the 12/7 one. 5) Upload current photos. The profile shows 357 and the date of the last upload could not be read today.</p>
+</div>
+
+<!-- ===== SOCIAL ===== -->
+<h2 id="social">4. Social Media</h2>
+
+<table>
+<tr><th>Platform</th><th>Baseline (04-09)</th><th>Prior (12-03)</th><th>Current (12-17)</th></tr>
+<tr><td>Instagram</td><td>13,300 followers / 279 posts</td><td>~13K carried</td><td>~13K / 279 posts in search, looks like an old snapshot</td></tr>
+<tr><td>Facebook</td><td>~500 (stale est.)</td><td>1,221 carried</td><td><strong>1,299</strong> in search, undated</td></tr>
+<tr><td>TikTok</td><td>Activity unclear</td><td>1,408 carried</td><td>1,408 in search, undated</td></tr>
+<tr><td>LinkedIn</td><td>"Page exists"</td><td>106 carried</td><td>106 carried, unverified</td></tr>
+</table>
+
+<div class="rec-box">
+<strong>One Number Moved:</strong>
+<p>Facebook shows 1,299 followers in today's search results, the first change in months. Search listings can lag, and this one still shows six recommendations where the 12/1 read found seven, so treat it as a floor. The Instagram text still advertises March events. Nothing in the repo or logs shows the three baseline gaps closing: no conversion pass on the Linktree, no venue walkthrough video, no email capture from social. What social does have now is something to sell. The calendar runs ten events deep and the first one sold out.</p>
+</div>
+
+<div class="rec-box">
+<strong>Next Actions:</strong>
+<p>1) Post the retreat and the January 10 Bridal Sip &amp; See with ticket links. 2) Put the events calendar and the retreat at the top of the Linktree. 3) Screenshot the four follower counts so the next audit has real numbers.</p>
+</div>
+
+<!-- ===== REVIEWS ===== -->
+<h2 id="reviews">5. Reviews</h2>
+
+<table>
+<tr><th>Platform</th><th>Baseline</th><th>Prior (12-03)</th><th>Current (12-17)</th></tr>
+<tr><td>Google</td><td>127 / 4.9★</td><td>152 / 4.8★, 17 replied</td><td><strong>159 / 4.8★</strong>, at least 23 replied (live today)</td></tr>
+<tr><td>Airbnb</td><td>Not tracked</td><td>One listing read</td><td>Three listings, <strong>21 reviews, 1 reply</strong>: 3.8 / 5, 4.82 / 11 and 4.2 / 5 (12/11, same on 12/12)</td></tr>
+<tr><td>ResortPass</td><td>Not tracked</td><td>9.4 / 57</td><td>9.4 / 57 (live today). Newest review still Sep 16</td></tr>
+<tr><td>Expedia</td><td>8.0, few</td><td>8.4 / 45</td><td>8.4 / 45 carried from 12/1. 4 drafts, none confirmed posted</td></tr>
+<tr><td>The Knot</td><td>~3–5 positive</td><td>8 / 4.5★, 1★ at 280 days</td><td>8 / 4.5★ (live today). 1★ now <strong>294 days</strong> unreplied</td></tr>
+<tr><td>Facebook</td><td>5.0 (5)</td><td>7 / 88%</td><td>7 / 88% carried from 12/1</td></tr>
+<tr><td>Yelp</td><td>5.0 (1)</td><td>4.5 / 2</td><td>4.5 / 2 carried from 12/1</td></tr>
+<tr><td>TripAdvisor</td><td>0, unclaimed</td><td>0, unclaimed</td><td>0, unclaimed, no guest photos (live today)</td></tr>
+<tr><td>Hipcamp</td><td>Listed, 0 reviews</td><td>Listing URL redirects</td><td>Redirected to the Texas index again (12/12)</td></tr>
+<tr><td>WeddingWire</td><td>Listing exists</td><td>Listing URL redirects</td><td>Still lands on a barn-venue category page (live today)</td></tr>
+</table>
+
+<div class="rec-box amber">
+<strong>Airbnb Is the Weak Spot Nobody Was Watching:</strong>
+<p>The review monitor read all 21 Airbnb reviews on 12/11 for the first time. One has a host reply. Three 3★ reviews do not, the newest from October: trash left in the tent, a key the guests could not find, and nobody reachable. Airbnb marks that tent listing in the bottom 10% of eligible listings. Seven replies are written in <code>brand/review-log/2026-12-11.md</code>, some with facts to confirm first.</p>
+</div>
+
+<div class="rec-box amber">
+<strong>The Same Four Complaints Keep Coming Back:</strong>
+<p>Tent comfort: heat in December, A/C in summer, wind noise in October. Coffee: two Airbnb guests and now Andre. Nobody at the desk: Andre on Google, Jules on Airbnb. Pool and bar hours: a ResortPass guest in September paid, arrived at 11, and watched the pool close at 2 with no warning. None of these is a marketing problem, and no reply fixes them. They are short, cheap items for the ranch.</p>
+</div>
+
+<div class="rec-box">
+<strong>Listing Copy:</strong>
+<p>The Knot description read live today still carries the banned adjective, a fixed unit count, and a 50-guest figure, right next to a 300+ capacity. The 12/3 audit saw only the opening lines and called them clean. On the good side, a campground guide at allparx.com ranks Rancho first of 20 in Austin, using 4.9 on 141 Google reviews.</p>
+</div>
+
+<div class="rec-box">
+<strong>Why It Stays D:</strong>
+<p>Google is being worked now and that credit sits in the GBP grade. Everywhere else, the replies are written and unposted, and the free TripAdvisor claim has been open for 252 days. Seven Airbnb replies and the Knot reply would move this to C.</p>
+</div>
+
+<div class="rec-box">
+<strong>Next Actions:</strong>
+<p>1) Post the Airbnb replies, Jules first. 2) Post the Knot reply and rewrite that description in the same login. 3) Log in to Hipcamp and WeddingWire and find out whether the listings were paused or removed. 4) Claim TripAdvisor (listing <code>d33307272</code>), about 20 minutes.</p>
+</div>
+
+<!-- ===== BOOKING ===== -->
+<h2 id="booking">6. Booking Flow</h2>
+
+<div class="rec-box green">
+<strong>The Ranch Is Selling Tickets:</strong>
+<p>The calendar shows ten dated events from December 20 to February 27: Horses &amp; Pilates, a wellness morning and horseback rides on January 3, a free Bridal Sip &amp; See on January 10, the retreat, two Rancho Rodeos, and three more days of horseback rides in February. Every one has a ticket link. Horses &amp; Pilates is sold out at $84. The last audit said the site carried no dated events. That was wrong in practice: the calendar loads after the page does, and the earlier check read only the raw page. Search engines may have the same blind spot.</p>
+</div>
+
+<div class="rec-box green">
+<strong>The Links Resolve:</strong>
+<p>Cloudbeds returned 200 today. ResortPass is live at $15 for a half day and $20 for a full day. The retreat page sends every ticket button to the right Square checkout and links room booking to the retreat dates.</p>
+</div>
+
+<div class="rec-box amber">
+<strong>What Is Broken or Unclear:</strong>
+<p>(1) The Horses &amp; Pilates time conflict, covered above. (2) The Square page for the retreat lists ZIP 78722. The ranch is in 78653, and 78722 is in the city. (3) The overnight retreat pass does not include a room. The page says so clearly, but expect the question. (4) The homepage still links to the Hipcamp listing. (5) Nobody has traced one real inquiry from form to reply, open since 9/24. Response time is still unmeasured.</p>
+</div>
+
+<div class="rec-box">
+<strong>Next Actions:</strong>
+<p>1) Text or email Sunday's ticket holders the 9:30 AM check-in so the website error does not cost anyone the class. 2) Fix the ZIP on the retreat checkout. 3) Add start times to the other nine events. 4) Remove the Hipcamp link until the listing is confirmed live. 5) Trace one real inquiry and write down how long the reply took.</p>
+</div>
+
+<!-- ===== HONEYBOOK ===== -->
+<h2 id="honeybook">7. HoneyBook</h2>
+
+<div class="rec-box">
+<strong>No Change, and No Way to Check:</strong>
+<p>Nothing in the repo, the logs, or the run history touches HoneyBook. The grade is carried, not confirmed. There is no record of a flow for corporate retreats, private events, or glamping packages. The wedding flow and bar tiers are assumed unchanged since April.</p>
+</div>
+
+<div class="rec-box amber">
+<strong>The Demand Is There:</strong>
+<p>A corporate group left a 5★ on Google two days ago. The ranch corporate-retreat search returned five Rancho pages today. The Bridal Sip &amp; See on January 10 will put couples on the property with in-person discounts. Each of those leads needs a proposal and a follow-up clock waiting for it.</p>
+</div>
+
+<div class="rec-box">
+<strong>Next Actions:</strong>
+<p>1) Have the wedding proposal and the Sip &amp; See discount loaded before January 10. 2) Clone the wedding flow into a corporate-retreat flow. 3) Send one screenshot of the pipeline so the next audit grades it on evidence.</p>
+</div>
+
+<!-- ===== OPERATIONS ===== -->
+<h2 id="operations">8. Operations</h2>
+
+<div class="rec-box green">
+<strong>What Improved:</strong>
+<p>The ranch side moved without being chased. Replies went out, a Google event post went live, the retreat went from a standalone page to the main site in a day, and a holiday market brought in two happy vendors. On the repo side, review monitoring is publishing to the live repo again and can now read Airbnb.</p>
+</div>
+
+<div class="rec-box amber">
+<strong>The Scheduled Tasks Went Quiet:</strong>
+<p>Nothing from the Rancho tasks that run on this Mac is dated between 12/13 and this audit. The daily site check last ran 12/12. Weekly metrics missed 12/9 and 12/16, so the dashboard still shows 12/2 numbers and promises an update on 12/9. The weekly competitive read missed 12/7 and 12/14. The Mac has not restarted since November 9, so a reboot is not the reason. The horse guide task kept publishing, on 12/9 and 12/16. The Tuesday wedding guides have not published since 11/24.</p>
+</div>
+
+<div class="rec-box amber">
+<strong>The Stuck Checkout Is Still Stuck:</strong>
+<p>90 days now, 232 commits behind, up from 185 on 12/3. Ten review reports and six post drafts exist only there. 52 leftover working folders sit next to the repo. There are also two review monitors keeping separate books: the one on the live repo could not see replies, so it still lists work that was finished a week ago.</p>
+</div>
+
+<div class="rec-box">
+<strong>Still Open — Structural:</strong>
+<p><code>ga4MeasurementId</code> is still blank in <code>main.js</code>, confirmed live today, so ticket sales cannot be tied to a channel. Search Console has no API access. The Vercel GitHub token is still broad-scoped. The bar manager role is unfilled on paper, and Andre's review describes what an empty front desk looks like from a guest's side. No update on the ownership questions has been recorded since April 23.</p>
+</div>
+
+<div class="rec-box">
+<strong>Next Actions:</strong>
+<p>1) Test every tent and cabin heater now, and again before the January 23 overnight. 2) Open the Claude app on the Mac and check which scheduled tasks are paused or failing. 3) Fix the checkout: abort the rebase, save the uncommitted and untracked files, reset to <code>origin/main</code>. About 15 minutes with a session watching. 4) Paste in a GA4 ID. 5) Post a phone number guests can reach when the desk is empty.</p>
+</div>
+
+<!-- ===== BOTTOM LINE ===== -->
+<h2 id="bottom">9. Bottom Line</h2>
+
+<p>This is the first audit since April where the Google profile grade went up. The ranch team answered two of the three reviews that mattered and put a real event on Google. That event is sold out. GBP goes from C to C+. Everything else holds.</p>
+
+<p>The risk moved from marketing to the property. The new 2★ is about a heater, an empty desk and a cold greeting, and the same themes run through the Airbnb reviews. The ranch has overnight retreat guests coming on January 23. A cold tent that night costs more than any keyword.</p>
+
+<p><strong>The bet for the next audit:</strong> fix Sunday's start time today. Test the heaters this week and reply to Andre with what you found. Then post the Airbnb and Knot replies in one sitting. Do that and GBP reads B- and Reviews gets to C for the first time.</p>
+
+<p style="margin-top: 32px; padding-top: 24px; border-top: 1px solid #E8E0D4; font-size: 0.8rem; color: #8B7D6B;">
+Audit prepared December 17, 2026 &middot; Sources: /audits/2026-04-09-business-audit.html (baseline), /audits/2026-12-03-business-audit.html (prior), CONTEXT.md / CHANGELOG.md / TODO.md on origin/main (through 12/16), review logs 12/1, 12/9, 12/11 and 12/12, site-daily logs 12/4–12/12, horse guide logs 12/9 and 12/16, weekly metrics 12/2, plus live checks on 12/17: rendered Google listing (count, rating, star split, newest and lowest reviews with replies, owner post), rendered events calendar, Square pages for Horses &amp; Pilates and the retreat, HTTP status for ranchomoonrise.com and rancho-moonrise.vercel.app, homepage review-count copy and schema, sitemap count, GA4 config, capacity copy, Cloudbeds, ResortPass, The Knot, TripAdvisor and WeddingWire. Search ran in extended mode for the ten tracked keywords plus "best wedding venues near Austin Texas 2026", "best glamping near Austin Texas with pool" and "corporate retreat venue near Austin ranch". Not readable: the full Google reply list, GBP dashboard, Search Console, Publer, HoneyBook, PageSpeed, AI-engine citations. Figures from those are carried and marked, or left out.
+</p>
+
+</div>
+</body>
+</html>

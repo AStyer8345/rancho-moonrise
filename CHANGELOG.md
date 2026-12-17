@@ -1,5 +1,19 @@
 # Rancho Moonrise — Changelog
 
+## 2026-12-17
+
+- **rancho-biweekly-audit:** Published audit #6, `site/audits/2026-12-17-business-audit.html`. Covers 14 days since 12-03.
+- **Grades:** Website A (flat), GBP **C → C+**, Social B- (mostly unverified), Reviews D (flat), Booking B+ (flat), HoneyBook B (unverified), Operations B- (flat).
+- **Why GBP rose:** owner replies dated about a week ago now sit under Samantha James 2★, Joaly Segura Cervantes 1★, Jennifer Trotter, Sydney, Cynthia Lopez and Addie Archer (17 → at least 23 replied). First confirmed Google post since April: the 12/7 Horses & Pilates event.
+- **Google live 12/17: 159 @ 4.8** (148 / 5 / 0 / 2 / 4). New 2★ from Andre Ziegler (~12/14): tent heater could not keep up and threw an E9 error, empty main building, no coffee, cold greeting. No reply. Stacey Kawakami 1★ also still open.
+- **Time-sensitive:** `/events/` shows Horses & Pilates on 12/20 at 12:00 PM. The Square ticket says check-in 9:30 AM, class 10 AM; the Google post says 10 AM to 1 PM. Sold out at $84. Not changed here: event times live in the admin.
+- **Search:** ten tracked keywords re-run today, **7 → 6** in the top 10. Safari tent #3, glamping with pool #4, local things-to-do #5, bachelorette #6, corporate retreat #7, ranch wedding venue #7; "glamping near austin" absent (was #7). Single search samples.
+- **Correction to the 12-03 audit:** it said the site carried no dated events. The calendar loads by script; rendered today it shows ten, 12/20 to 2/27, all with ticket links.
+- **Also found:** Square retreat checkout lists ZIP 78722 (ranch is 78653); The Knot description still has the banned adjective and a unit count; WeddingWire still redirects (live); no Rancho scheduled-task output from 12/13 to 12/16; weekly metrics missed 12/9 and 12/16, competitive read missed 12/7 and 12/14.
+- Review read path that works signed out: the Google Hotels entity page `/reviews` view, sorted by Most recent and Lowest score. It shows owner replies, about ten reviews per sort.
+- Audits tab card added above 12-03 in both improvement-plan copies. April 9 baseline audit and its gold card untouched. New items in `TODO.md` under "NEEDS ADAM — From 2026-12-17 Bi-Weekly Audit".
+- Published from worktree `../rancho-moonrise-audit-20261217` off `origin/main`. Main checkout left alone apart from a copy of the audit HTML. GOALS.md is outside the connected folders and was not read.
+
 ## 2026-12-11
 
 - **rancho-site-daily:** `/new-year-retreat/` meta description cut from 213 to 149 characters so the whole snippet fits in search results; dates, activities and both prices kept, plus "overnight programming". Title (about 82 characters) left as is because shortening it drops the Makie Moves credit. Gate: 41/41 routes 200, JSON-LD and breadcrumbs on all of them, AEO 25/41. Run-log: `run-logs/2026-12-11-seo.md`.
